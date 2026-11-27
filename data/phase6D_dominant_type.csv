@@ -1,0 +1,4 @@
+method,accuracy,macro_F1
+ST-ResNet+ (argmax of the six predicted counts),0.4297982422982423,0.23836305715370834
+Historical frequency (argmax of 52-week counts per type),0.42461254961254963,0.26158567186507053
+always the most common type (THEFT),0.34253921753921757,0.08504760061238496

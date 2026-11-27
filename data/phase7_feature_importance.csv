@@ -1,0 +1,1243 @@
+tag,model,grid,crime_type,split,feature,group,ig_share,lo,hi,sign,rank
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,log1p_count,own history,0.06553843,0.06514754537492991,0.06593489162623882,1.0,7.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,hot_flag,own history,0.080048144,0.07964103445410728,0.0804209453985095,1.0,6.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,nb1_mean_log1p,neighbour history,0.035110913,0.03479778422042727,0.035424459259957075,1.0,12.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,nb2_mean_log1p,neighbour history,0.06183408,0.06101587042212486,0.06275295428931713,-1.0,8.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,nb1_hot_frac,neighbour history,0.060749978,0.06021477924659848,0.061235890723764896,1.0,9.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,nb2_hot_frac,neighbour history,0.045472443,0.0449849764816463,0.04595660800114274,1.0,10.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,eligible,own history,0.021954184,0.021795435715466736,0.022109251562505962,-1.0,14.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,share,own history,0.13379852,0.13329218178987504,0.13432650677859784,1.0,1.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,log1p_mean_4w,own history,0.08216935,0.08168318271636962,0.08268625773489476,1.0,5.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,log1p_mean_12w,own history,0.09434768,0.09383098110556602,0.09490325618535281,1.0,3.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,log1p_mean_52w,own history,0.08452776,0.08397349566221238,0.08511655014008283,1.0,4.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,hot_freq_52w,own history,0.10594835,0.10556669104844332,0.10632012654095888,1.0,2.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,static:x_c_km,static,0.00461828,0.004574933927506209,0.00466146880062297,1.0,20.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,static:y_c_km,static,0.004630119,0.004579727200325579,0.004688257002271712,-1.0,19.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,static:dist_center_km,static,0.0027565432,0.002733709232416004,0.0027799996663816274,1.0,22.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,static:dist_loop_km,static,0.004685459,0.0046470399131067095,0.004723077267408371,-1.0,18.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,static:dist_ohare_km,static,0.00325757,0.0032213636266533287,0.003294355212710798,-1.0,21.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,static:lr_mean_count,static,0.03657018,0.03645328134298324,0.036688762996345756,1.0,11.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,static:lr_hot_freq,static,0.031213388,0.031083963671699168,0.03134373240172863,1.0,13.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,static:nb1_lr_mean,static,0.01091938,0.010863246396183968,0.010972579754889012,1.0,16.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,static:nb2_lr_mean,static,0.0065087094,0.006455596722662449,0.006564819777850062,1.0,17.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,static:local_conc,static,0.01840547,0.01817535231821239,0.018706216290593148,1.0,15.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,cal:calendar_1,calendar,0.00055280415,0.0004428135194757488,0.0006696941854897887,-1.0,26.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,cal:calendar_2,calendar,0.0006297834,0.0005127798838657327,0.0007517318765167147,-1.0,25.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,cal:calendar_3,calendar,0.002073474,0.0016772497561760246,0.002444903302239254,-1.0,23.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,validation,cal:calendar_4,calendar,0.0016790028,0.001345638558268547,0.0019605971581768246,-1.0,24.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,log1p_count,own history,0.06235057,0.061934925615787506,0.06281012799590827,1.0,8.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,hot_flag,own history,0.08232858,0.08204180896282195,0.0825966652482748,1.0,5.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,nb1_mean_log1p,neighbour history,0.033528846,0.03318422408774495,0.03389595067128539,1.0,12.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,nb2_mean_log1p,neighbour history,0.058175,0.056951658148318526,0.0594886926934123,-1.0,9.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,nb1_hot_frac,neighbour history,0.06455643,0.06408718079328538,0.06499817427247763,1.0,7.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,nb2_hot_frac,neighbour history,0.04871982,0.04823096571490169,0.04918725304305553,1.0,10.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,eligible,own history,0.022105897,0.021986907254904507,0.022215733863413335,-1.0,14.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,share,own history,0.13656814,0.13607841543853283,0.1370357371866703,1.0,1.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,log1p_mean_4w,own history,0.07807187,0.07765201758593321,0.0785482669249177,1.0,6.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,log1p_mean_12w,own history,0.090766944,0.09024348184466362,0.09135218057781458,1.0,3.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,log1p_mean_52w,own history,0.083832026,0.08308758102357387,0.08449070192873478,1.0,4.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,hot_freq_52w,own history,0.1094257,0.10875892899930477,0.11005123257637024,1.0,2.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,static:x_c_km,static,0.004473586,0.0043957137502729894,0.004542927711736411,1.0,19.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,static:y_c_km,static,0.0042990283,0.004194756713695824,0.004386253445409239,-1.0,20.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,static:dist_center_km,static,0.002820379,0.0027874309627804903,0.0028505404479801655,1.0,22.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,static:dist_loop_km,static,0.004740797,0.004693827021401376,0.004784006567206234,-1.0,18.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,static:dist_ohare_km,static,0.003211662,0.0031880220922175795,0.0032353523769415916,-1.0,21.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,static:lr_mean_count,static,0.037158504,0.03699954468756914,0.037304886244237424,1.0,11.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,static:lr_hot_freq,static,0.031629138,0.03143777567893267,0.031791357602924106,1.0,13.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,static:nb1_lr_mean,static,0.011297102,0.011201804503798485,0.011386420577764511,1.0,16.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,static:nb2_lr_mean,static,0.006856499,0.006805549503769726,0.006904457090422511,1.0,17.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,static:local_conc,static,0.018099153,0.01796932928264141,0.018226801324635743,1.0,15.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,cal:calendar_1,calendar,0.00061849336,0.0004905230285658036,0.0007455097918864339,-1.0,25.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,cal:calendar_2,calendar,0.00061385497,0.0004911280979285948,0.0007341849806834944,-1.0,26.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,cal:calendar_3,calendar,0.0021757085,0.0017687705811113119,0.002603112650103867,-1.0,23.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,test,cal:calendar_4,calendar,0.0015763203,0.0012440981779946014,0.0018958941363962367,-1.0,24.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,log1p_count,own history,0.06404353,0.06354000754654407,0.06460622604936361,1.0,7.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,hot_flag,own history,0.081117734,0.08069804981350899,0.08151501901447773,1.0,5.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,nb1_mean_log1p,neighbour history,0.034368843,0.034059022180736066,0.03469058312475681,1.0,12.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,nb2_mean_log1p,neighbour history,0.06011812,0.05925248470157385,0.06100986273959279,-1.0,9.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,nb1_hot_frac,neighbour history,0.06253514,0.061907944921404126,0.06314448267221451,1.0,8.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,nb2_hot_frac,neighbour history,0.046995237,0.04639652390033007,0.04754504971206188,1.0,10.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,eligible,own history,0.022025278,0.021915115229785443,0.022121883230283856,-1.0,14.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,share,own history,0.13509731,0.13455608747899533,0.13559226728975773,1.0,1.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,log1p_mean_4w,own history,0.08024777,0.07962074354290963,0.08095715045928956,1.0,6.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,log1p_mean_12w,own history,0.09266869,0.0920610448345542,0.09331985544413328,1.0,3.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,log1p_mean_52w,own history,0.08420137,0.0837313188239932,0.08468763045966625,1.0,4.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,hot_freq_52w,own history,0.107579015,0.10696347746998072,0.10819224566221237,1.0,2.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,static:x_c_km,static,0.00455043,0.004499040707014501,0.004597382200881839,1.0,19.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,static:y_c_km,static,0.0044748564,0.004401447530835867,0.004547398176509887,-1.0,20.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,static:dist_center_km,static,0.002786483,0.0027637388207949697,0.0028080495190806686,1.0,22.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,static:dist_loop_km,static,0.0047114105,0.00468026971211657,0.004740460694301873,-1.0,18.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,static:dist_ohare_km,static,0.003236045,0.0032144206459634008,0.0032608397596050054,-1.0,21.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,static:lr_mean_count,static,0.036846086,0.0367192723788321,0.03696907851845026,1.0,11.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,static:lr_hot_freq,static,0.03140833,0.03127648718655109,0.03152601346373558,1.0,13.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,static:nb1_lr_mean,static,0.0110964775,0.011019542580470443,0.011166458204388618,1.0,16.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,static:nb2_lr_mean,static,0.0066718035,0.0066114594577811655,0.00672843175707385,1.0,17.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,static:local_conc,static,0.018261833,0.01811721669510007,0.01844074632972479,1.0,15.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,cal:calendar_1,calendar,0.000583606,0.0004936027617077343,0.0006700005149468779,-1.0,26.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,cal:calendar_2,calendar,0.0006223217,0.0005365891978726722,0.0007104247299139387,-1.0,25.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,cal:calendar_3,calendar,0.002121425,0.001819449436152354,0.002422134991502389,-1.0,23.0
+convlstm_plus_1000m,ConvLSTM+,1000,all,all,cal:calendar_4,calendar,0.0016308328,0.001385198935167864,0.0018806616426445544,-1.0,24.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,log1p_count,own history,0.04649507,0.046251123677939175,0.04672165438532829,1.0,9.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,hot_flag,own history,0.039881703,0.03910267297178507,0.04068399490788579,-1.0,12.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,nb1_mean_log1p,neighbour history,0.05603232,0.055108530446887016,0.05696182232350111,1.0,6.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,nb2_mean_log1p,neighbour history,0.03414472,0.03353010760620236,0.03476811647415161,1.0,13.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,nb1_hot_frac,neighbour history,0.04793402,0.046981336828321216,0.048919064458459616,1.0,8.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,nb2_hot_frac,neighbour history,0.022899965,0.022525740787386894,0.02329466720111668,1.0,17.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,eligible,own history,0.025201408,0.024965312145650388,0.025432985741645098,-1.0,15.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,share,own history,0.040072385,0.039281952939927575,0.04084306573495269,-1.0,11.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,log1p_mean_4w,own history,0.050610412,0.050088968873023984,0.051097591686993835,1.0,7.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,log1p_mean_12w,own history,0.12188476,0.12055946663022041,0.12333050612360238,1.0,1.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,log1p_mean_52w,own history,0.11950245,0.11842153184115886,0.12055918518453837,1.0,2.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,hot_freq_52w,own history,0.0584196,0.05767839783802629,0.059123853128403424,1.0,5.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,static:x_c_km,static,0.007898369,0.007817861624062061,0.00797570061404258,1.0,21.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,static:y_c_km,static,0.011874817,0.01175934630446136,0.011986183444969356,-1.0,18.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,static:dist_center_km,static,0.0052866326,0.005218799435533583,0.005350434174761176,1.0,24.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,static:dist_loop_km,static,0.011626821,0.011582116759382189,0.011668678256683052,1.0,19.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,static:dist_ohare_km,static,0.008752607,0.00864368334878236,0.008852076553739607,1.0,20.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,static:lr_mean_count,static,0.091066636,0.0896891187876463,0.09237477835267782,1.0,3.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,static:lr_hot_freq,static,0.084964775,0.08383302465081215,0.08604491278529167,1.0,4.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,static:nb1_lr_mean,static,0.025032064,0.02486547050066292,0.02518832702189684,-1.0,16.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,static:nb2_lr_mean,static,0.027333155,0.027135484293103217,0.027519567823037504,-1.0,14.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,static:local_conc,static,0.0420657,0.04160644672811031,0.04253428103402257,1.0,10.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,cal:calendar_1,calendar,0.004330328,0.0036001590022351595,0.005104473326355219,-1.0,25.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,cal:calendar_2,calendar,0.006189028,0.005002839234657585,0.007186709251254797,1.0,23.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,cal:calendar_3,calendar,0.0029115668,0.0023628957278560847,0.0034417731279972937,-1.0,26.0
+convlstm_plus_250m,ConvLSTM+,250,all,validation,cal:calendar_4,calendar,0.007588681,0.006091431132517755,0.008854059129953384,1.0,22.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,log1p_count,own history,0.046221536,0.04585138438269496,0.046579478029161694,1.0,8.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,hot_flag,own history,0.037941415,0.036951111257076265,0.03894918486475944,-1.0,12.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,nb1_mean_log1p,neighbour history,0.05344437,0.052314483746886256,0.05453645642846823,1.0,6.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,nb2_mean_log1p,neighbour history,0.032065567,0.03139346931129694,0.03271940862759948,1.0,13.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,nb1_hot_frac,neighbour history,0.044752825,0.043580275401473044,0.04590423759073019,1.0,9.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,nb2_hot_frac,neighbour history,0.021604411,0.02119100373238325,0.022024381812661885,1.0,17.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,eligible,own history,0.026513787,0.026174194924533368,0.026818733382970094,-1.0,15.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,share,own history,0.043747753,0.04285696716979146,0.044629277754575016,-1.0,11.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,log1p_mean_4w,own history,0.049636606,0.04894622247666121,0.05030566118657589,1.0,7.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,log1p_mean_12w,own history,0.11838015,0.11675449963659049,0.12005732674151659,1.0,2.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,log1p_mean_52w,own history,0.12146902,0.11987108495086432,0.12291412353515625,1.0,1.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,hot_freq_52w,own history,0.058381964,0.05746493367478252,0.05916717536747455,1.0,5.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,static:x_c_km,static,0.008196594,0.008106870041228832,0.008282189629971981,1.0,21.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,static:y_c_km,static,0.012095846,0.011970914015546442,0.012209543376229703,-1.0,18.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,static:dist_center_km,static,0.005361944,0.005291617417242378,0.005427766928914934,1.0,24.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,static:dist_loop_km,static,0.011922053,0.011832257034257054,0.01201277356594801,-1.0,19.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,static:dist_ohare_km,static,0.008862711,0.008784889127127826,0.00893598753027618,1.0,20.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,static:lr_mean_count,static,0.09395466,0.0925905391573906,0.09530150704085827,1.0,3.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,static:lr_hot_freq,static,0.08728799,0.08621785342693329,0.08837111294269562,1.0,4.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,static:nb1_lr_mean,static,0.025614314,0.025462740706279872,0.02574773021042347,-1.0,16.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,static:nb2_lr_mean,static,0.02792932,0.027746997820213438,0.02809565085917711,-1.0,14.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,static:local_conc,static,0.043780703,0.04320041118189692,0.044350127689540386,1.0,10.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,cal:calendar_1,calendar,0.0045892005,0.0037654628744348884,0.005401064828038216,-1.0,25.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,cal:calendar_2,calendar,0.006079519,0.004906913067679852,0.007133319554850459,1.0,23.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,cal:calendar_3,calendar,0.002972624,0.0024102351104374974,0.0035282376047689463,-1.0,26.0
+convlstm_plus_250m,ConvLSTM+,250,all,test,cal:calendar_4,calendar,0.0071931407,0.005670135701075196,0.008633249509148299,1.0,22.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,log1p_count,own history,0.046366695,0.04614628683775664,0.046568017732352016,1.0,9.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,hot_flag,own history,0.038971562,0.038260435499250886,0.03963496778160334,-1.0,12.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,nb1_mean_log1p,neighbour history,0.054818064,0.05400076135993004,0.0556254125200212,1.0,6.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,nb2_mean_log1p,neighbour history,0.03316908,0.032624499220401046,0.03372081657871604,1.0,13.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,nb1_hot_frac,neighbour history,0.046441462,0.04553593806922436,0.047330353409051895,1.0,8.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,nb2_hot_frac,neighbour history,0.022291973,0.021936765965074302,0.02262923330999911,1.0,17.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,eligible,own history,0.02581728,0.02553041074424982,0.02608008049428463,-1.0,15.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,share,own history,0.041796926,0.04103968385607004,0.042559062410145995,-1.0,11.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,log1p_mean_4w,own history,0.050153375,0.04970931578427553,0.05057739242911339,1.0,7.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,log1p_mean_12w,own history,0.12024043,0.11906885541975498,0.12148087378591299,1.0,2.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,log1p_mean_52w,own history,0.120425195,0.11945410277694464,0.12144135478883981,1.0,1.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,hot_freq_52w,own history,0.058401834,0.05781862195581198,0.05896130660548806,1.0,5.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,static:x_c_km,static,0.008038287,0.00796453612856567,0.008114037290215492,1.0,21.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,static:y_c_km,static,0.011978534,0.011890879273414612,0.012065201858058571,-1.0,18.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,static:dist_center_km,static,0.00532192,0.005271012289449572,0.005371335532981902,1.0,24.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,static:dist_loop_km,static,0.011765341,0.011700436938554049,0.011830205004662276,-1.0,19.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,static:dist_ohare_km,static,0.008804279,0.00873691770248115,0.008874598261900245,1.0,20.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,static:lr_mean_count,static,0.0924219,0.09136963356286287,0.09347344487905503,1.0,3.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,static:lr_hot_freq,static,0.08605474,0.08520414009690284,0.08689959384500981,1.0,4.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,static:nb1_lr_mean,static,0.025305292,0.025167598482221366,0.025436593545600773,-1.0,16.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,static:nb2_lr_mean,static,0.027612753,0.02745646480470896,0.027768801525235177,-1.0,14.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,static:local_conc,static,0.04287039,0.042439970374107364,0.04330400722101331,1.0,10.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,cal:calendar_1,calendar,0.0044517643,0.0038509333739057184,0.005006986204534769,-1.0,25.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,cal:calendar_2,calendar,0.0061376393,0.005326252058148384,0.006968052347656339,1.0,23.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,cal:calendar_3,calendar,0.002940194,0.0025307212374173103,0.0033521356526762247,-1.0,26.0
+convlstm_plus_250m,ConvLSTM+,250,all,all,cal:calendar_4,calendar,0.007403106,0.006335247145034373,0.008550716750323772,1.0,22.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,log1p_count,own history,0.03263503,0.032395520620048045,0.03289433503523469,1.0,13.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,hot_flag,own history,0.05178527,0.05152234975248575,0.05203403625637293,1.0,8.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,nb1_mean_log1p,neighbour history,0.037977885,0.03748848680406809,0.03846235005185008,1.0,11.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,nb2_mean_log1p,neighbour history,0.04884386,0.04791222121566534,0.04979098718613386,-1.0,9.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,nb1_hot_frac,neighbour history,0.058015674,0.05775850526988506,0.05827216291800141,1.0,6.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,nb2_hot_frac,neighbour history,0.035091307,0.034835379011929034,0.03534849779680371,1.0,12.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,eligible,own history,0.024645666,0.024492354970425366,0.024796131625771524,-1.0,14.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,share,own history,0.123439275,0.12282745745033026,0.12401563115417957,1.0,1.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,log1p_mean_4w,own history,0.04824399,0.04789486201480031,0.048618275206536055,1.0,10.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,log1p_mean_12w,own history,0.10439078,0.10347923543304205,0.1053919406607747,1.0,3.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,log1p_mean_52w,own history,0.103026606,0.10241869613528251,0.10364201590418816,1.0,4.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,hot_freq_52w,own history,0.10970835,0.10900439023971557,0.11039192527532578,1.0,2.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,static:x_c_km,static,0.006844517,0.006759148871060461,0.006924050091765821,1.0,21.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,static:y_c_km,static,0.009690743,0.009573700302280486,0.00980801391415298,-1.0,18.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,static:dist_center_km,static,0.004143044,0.004071475868113339,0.004208525724243373,1.0,22.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,static:dist_loop_km,static,0.008595508,0.008522218209691346,0.00867108756210655,-1.0,19.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,static:dist_ohare_km,static,0.008152095,0.008089467557147146,0.008212143159471452,-1.0,20.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,static:lr_mean_count,static,0.06350021,0.06310340501368046,0.06388043295592069,1.0,5.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,static:lr_hot_freq,static,0.051809285,0.05139500200748444,0.05218978961929679,1.0,7.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,static:nb1_lr_mean,static,0.016797565,0.01670351978391409,0.016888002445921303,1.0,17.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,static:nb2_lr_mean,static,0.018585263,0.018400611355900764,0.018754508579149842,-1.0,16.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,static:local_conc,static,0.024524475,0.02413875553756952,0.024894076585769653,1.0,15.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,cal:calendar_1,calendar,0.003066248,0.002548715804005042,0.0036088921420741825,-1.0,23.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,cal:calendar_2,calendar,0.002105846,0.0017008387309033425,0.0024547811190132047,-1.0,25.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,cal:calendar_3,calendar,0.0025619704,0.0020841188088525087,0.0030249421193730085,-1.0,24.0
+convlstm_plus_500m,ConvLSTM+,500,all,validation,cal:calendar_4,calendar,0.0018195399,0.001456641932600178,0.0021244088013190774,-1.0,26.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,log1p_count,own history,0.031368583,0.031144804321229458,0.03159226533025503,1.0,13.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,hot_flag,own history,0.05224816,0.05191816622391343,0.0525520327500999,1.0,7.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,nb1_mean_log1p,neighbour history,0.035601225,0.035068991221487524,0.03612721376121044,1.0,12.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,nb2_mean_log1p,neighbour history,0.045117173,0.04404356377199292,0.046192037686705587,-1.0,10.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,nb1_hot_frac,neighbour history,0.058844198,0.05865098759531975,0.05905224895104766,1.0,6.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,nb2_hot_frac,neighbour history,0.035966717,0.03561455849558115,0.0362952146679163,1.0,11.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,eligible,own history,0.025099033,0.024878595629706977,0.025300140678882598,-1.0,15.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,share,own history,0.12703349,0.12640153616666794,0.12761867716908454,1.0,1.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,log1p_mean_4w,own history,0.04667834,0.046243895404040815,0.04712593629956245,1.0,9.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,log1p_mean_12w,own history,0.10079945,0.0997945973649621,0.10180131793022155,1.0,4.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,log1p_mean_52w,own history,0.1017499,0.10080521646887064,0.10262312758713961,1.0,3.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,hot_freq_52w,own history,0.11439923,0.11358134876936674,0.1151667956262827,1.0,2.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,static:x_c_km,static,0.006865053,0.006722020986489952,0.007009034603834152,1.0,21.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,static:y_c_km,static,0.009574025,0.009416617266833783,0.009728608978912234,-1.0,18.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,static:dist_center_km,static,0.0042700847,0.004193892539478839,0.004345502506475895,1.0,22.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,static:dist_loop_km,static,0.008938043,0.008832441363483667,0.009045142913237214,-1.0,19.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,static:dist_ohare_km,static,0.0082082385,0.008121857210062445,0.008294495963491499,-1.0,20.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,static:lr_mean_count,static,0.06402006,0.06368207782506943,0.06434410512447357,1.0,5.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,static:lr_hot_freq,static,0.052099902,0.05172809585928917,0.05248451801016927,1.0,8.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,static:nb1_lr_mean,static,0.017095795,0.01699514500796795,0.017191933887079357,1.0,17.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,static:nb2_lr_mean,static,0.019094793,0.0189458129927516,0.0192343819886446,-1.0,16.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,static:local_conc,static,0.025272822,0.024868933577090503,0.02570643266662955,1.0,14.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,cal:calendar_1,calendar,0.0031861595,0.0026345194200985134,0.0037463655113242566,-1.0,23.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,cal:calendar_2,calendar,0.0020717038,0.0016675084159942343,0.0024472169345244764,-1.0,25.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,cal:calendar_3,calendar,0.0026499731,0.002141242293873802,0.0031569329788908363,-1.0,24.0
+convlstm_plus_500m,ConvLSTM+,500,all,test,cal:calendar_4,calendar,0.0017478507,0.001383530197199434,0.0020935461623594162,-1.0,26.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,log1p_count,own history,0.032040715,0.03179186675697565,0.032281615398824216,1.0,13.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,hot_flag,own history,0.052002337,0.051793169043958184,0.052232707291841506,1.0,7.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,nb1_mean_log1p,neighbour history,0.03686272,0.03637638436630368,0.03735916810110211,1.0,11.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,nb2_mean_log1p,neighbour history,0.047094896,0.046179041173309086,0.047951977141201495,-1.0,10.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,nb1_hot_frac,neighbour history,0.058404464,0.058208657614886763,0.05860504610463977,1.0,6.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,nb2_hot_frac,neighbour history,0.035502043,0.03525617690756917,0.03575811730697751,1.0,12.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,eligible,own history,0.024858436,0.024717923486605287,0.024994759913533927,-1.0,15.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,share,own history,0.12512589,0.1244296245276928,0.12574439719319344,1.0,1.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,log1p_mean_4w,own history,0.047509354,0.04715256243944168,0.047847568057477474,1.0,9.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,log1p_mean_12w,own history,0.10270542,0.1018563773483038,0.10361741036176682,1.0,3.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,log1p_mean_52w,own history,0.10242774,0.10185119695961475,0.10302890464663506,1.0,4.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,hot_freq_52w,own history,0.11190993,0.11106166038662195,0.11275284010916949,1.0,2.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,static:x_c_km,static,0.006854122,0.006772605935111642,0.006937053462024778,1.0,21.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,static:y_c_km,static,0.009635913,0.009537577745504677,0.009741210611537099,-1.0,18.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,static:dist_center_km,static,0.004202644,0.004146251641213894,0.004257377539761365,1.0,22.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,static:dist_loop_km,static,0.008756301,0.008677073358558118,0.008839450031518935,-1.0,19.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,static:dist_ohare_km,static,0.008178438,0.008124784100800753,0.00823062441777438,-1.0,20.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,static:lr_mean_count,static,0.06374407,0.0634646637365222,0.06401308309286832,1.0,5.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,static:lr_hot_freq,static,0.051945653,0.051669050566852094,0.05222800495103001,1.0,8.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,static:nb1_lr_mean,static,0.016937569,0.01686192648485303,0.01701538604684174,1.0,17.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,static:nb2_lr_mean,static,0.018824445,0.018697235081344844,0.018956139357760547,-1.0,16.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,static:local_conc,static,0.024875484,0.02457104385830462,0.025169210368767382,1.0,14.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,cal:calendar_1,calendar,0.0031225134,0.00271219426067546,0.0035257036448456346,-1.0,23.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,cal:calendar_2,calendar,0.0020898047,0.0017934674542630091,0.002382187242619693,-1.0,25.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,cal:calendar_3,calendar,0.002603232,0.002222327538765967,0.0029704850167036057,-1.0,24.0
+convlstm_plus_500m,ConvLSTM+,500,all,all,cal:calendar_4,calendar,0.001785875,0.001518243647296913,0.0020571549132000653,-1.0,26.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,log1p_count,own history,0.073516935,0.07305272743105888,0.07402377389371395,1.0,5.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,hot_flag,own history,0.06505695,0.06454068571329116,0.06558725107461214,1.0,6.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,nb1_mean_log1p,neighbour history,0.046868253,0.04641471058130264,0.04734924826771021,1.0,10.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,nb2_mean_log1p,neighbour history,0.04176413,0.041140544693917036,0.04242828553542495,1.0,12.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,nb1_hot_frac,neighbour history,0.04456223,0.04415684584528208,0.04492929391562939,1.0,11.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,nb2_hot_frac,neighbour history,0.033950068,0.033580589666962625,0.03431425215676427,1.0,13.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,eligible,own history,0.018927833,0.018830702546983956,0.019017821084707974,-1.0,16.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,share,own history,0.10406813,0.10348882488906383,0.10461296606808901,1.0,1.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,log1p_mean_4w,own history,0.07800669,0.0773023821413517,0.0787588631734252,1.0,4.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,log1p_mean_12w,own history,0.07808838,0.07728072069585323,0.07901249844580889,1.0,3.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,log1p_mean_52w,own history,0.06363217,0.0632498187944293,0.06403916142880917,1.0,8.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,hot_freq_52w,own history,0.097535454,0.09709276594221591,0.09800379890948534,1.0,2.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,static:x_c_km,static,0.012057216,0.011968949204310774,0.01213751151226461,-1.0,20.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,static:y_c_km,static,0.011645685,0.011584447883069515,0.01170239169150591,-1.0,21.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,static:dist_center_km,static,0.013286517,0.013210987346246839,0.013358346070162952,-1.0,19.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,static:dist_loop_km,static,0.020110024,0.019933232525363564,0.020285405917093158,-1.0,15.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,static:dist_ohare_km,static,0.011114735,0.010932797612622381,0.011294508492574096,1.0,22.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,static:lr_mean_count,static,0.06492335,0.06446833778172731,0.0653659539297223,1.0,7.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,static:lr_hot_freq,static,0.053147603,0.05259609632194042,0.05370910465717316,1.0,9.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,static:nb1_lr_mean,static,0.022180839,0.021877881465479733,0.022472230484709144,-1.0,14.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,static:nb2_lr_mean,static,0.017171377,0.01696941936388612,0.017337161302566528,-1.0,18.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,static:local_conc,static,0.01796343,0.017750611528754234,0.0181556461378932,1.0,17.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,cal:calendar_1,calendar,0.0033082673,0.0027378350088838486,0.0039030511339660733,-1.0,23.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,cal:calendar_2,calendar,0.0017537632,0.0013868374982848764,0.0020927056903019547,-1.0,26.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,cal:calendar_3,calendar,0.0023085144,0.0018729973118752242,0.0027265763375908135,-1.0,25.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,validation,cal:calendar_4,calendar,0.0030514558,0.002455880568595603,0.0035940922796726224,-1.0,24.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,log1p_count,own history,0.0710794,0.0705621387809515,0.07159733846783638,1.0,5.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,hot_flag,own history,0.06699937,0.06647637020796537,0.06752040702849627,-1.0,6.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,nb1_mean_log1p,neighbour history,0.044652924,0.0440392323769629,0.04528170498088002,1.0,11.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,nb2_mean_log1p,neighbour history,0.039736386,0.03892308864742518,0.040555758867412806,1.0,12.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,nb1_hot_frac,neighbour history,0.046410725,0.04612123528495431,0.0466916405595839,1.0,10.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,nb2_hot_frac,neighbour history,0.036533188,0.03614235688000918,0.03689020872116089,1.0,13.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,eligible,own history,0.019077428,0.019009367562830448,0.01913984613493085,-1.0,16.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,share,own history,0.10716509,0.10634476840496063,0.10798138808459043,1.0,1.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,log1p_mean_4w,own history,0.074867606,0.07402911875396967,0.0757046015933156,1.0,3.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,log1p_mean_12w,own history,0.074703865,0.07378953006118535,0.07565856128931045,1.0,4.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,log1p_mean_52w,own history,0.062394116,0.06181161440908909,0.06292279791086912,1.0,8.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,hot_freq_52w,own history,0.10031285,0.09963908046483994,0.10092739891260863,1.0,2.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,static:x_c_km,static,0.012164521,0.012088810605928303,0.012239584000781178,-1.0,20.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,static:y_c_km,static,0.011258024,0.011205533007159828,0.011307502700947224,-1.0,22.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,static:dist_center_km,static,0.013314031,0.013235580106265844,0.01339253738988191,-1.0,19.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,static:dist_loop_km,static,0.020256247,0.020078460033982993,0.020426229620352388,-1.0,15.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,static:dist_ohare_km,static,0.011432216,0.011262631416320801,0.011593906627967953,1.0,21.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,static:lr_mean_count,static,0.0657996,0.06530825551599265,0.06627893336117267,1.0,7.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,static:lr_hot_freq,static,0.05411918,0.053545262571424244,0.05470670107752085,1.0,9.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,static:nb1_lr_mean,static,0.021651702,0.02126830816268921,0.02207433171570301,-1.0,14.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,static:nb2_lr_mean,static,0.017480938,0.017331764660775663,0.017624435015022755,-1.0,18.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,static:local_conc,static,0.018294532,0.018149044038727878,0.018436287017539143,1.0,17.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,cal:calendar_1,calendar,0.0034206584,0.002805695915594697,0.004009500157553703,-1.0,23.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,cal:calendar_2,calendar,0.0016332688,0.0012940015440108255,0.0019624867592938243,-1.0,26.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,cal:calendar_3,calendar,0.0024069503,0.001964295923244208,0.0028591563110239803,-1.0,25.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,test,cal:calendar_4,calendar,0.002835228,0.002231618482619524,0.0034141222888138143,-1.0,24.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,log1p_count,own history,0.072370104,0.07190496399998665,0.07288076207041741,1.0,5.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,hot_flag,own history,0.06597215,0.06553227342665195,0.06648010369390249,1.0,6.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,nb1_mean_log1p,neighbour history,0.04582451,0.04532629111781716,0.04632365880534053,1.0,10.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,nb2_mean_log1p,neighbour history,0.040808365,0.040211109723895785,0.04139029756188393,1.0,12.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,nb1_hot_frac,neighbour history,0.04543293,0.04506275774911046,0.045791123621165754,1.0,11.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,nb2_hot_frac,neighbour history,0.035167903,0.03471730761229992,0.0356040989048779,1.0,13.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,eligible,own history,0.018998226,0.018936197040602565,0.019063361454755068,-1.0,16.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,share,own history,0.10552772,0.10490549877285957,0.10615254659205675,1.0,1.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,log1p_mean_4w,own history,0.07653033,0.07583290562033654,0.07726062685251237,1.0,3.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,log1p_mean_12w,own history,0.07649443,0.07574217543005943,0.07735046278685331,1.0,4.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,log1p_mean_52w,own history,0.06304928,0.06267243903130293,0.06343101393431425,1.0,8.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,hot_freq_52w,own history,0.09884191,0.09830850604921579,0.09938190020620823,1.0,2.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,static:x_c_km,static,0.012107118,0.012047159695066511,0.012166777974925935,-1.0,20.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,static:y_c_km,static,0.011462957,0.011397838057018817,0.011532340990379452,-1.0,21.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,static:dist_center_km,static,0.013299655,0.0132480833446607,0.013351378031075,-1.0,19.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,static:dist_loop_km,static,0.02017737,0.020042767142876984,0.02030335939489305,-1.0,15.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,static:dist_ohare_km,static,0.01126431,0.011134147504344582,0.011396520724520087,1.0,22.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,static:lr_mean_count,static,0.06533523,0.06496790237724781,0.06565870400518178,1.0,7.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,static:lr_hot_freq,static,0.053603124,0.05312736677005887,0.054012720845639704,1.0,9.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,static:nb1_lr_mean,static,0.021933557,0.021703607216477395,0.02218119860626757,-1.0,14.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,static:nb2_lr_mean,static,0.017316692,0.017181866616010667,0.017439653631299734,-1.0,18.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,static:local_conc,static,0.01811931,0.01797221782617271,0.018257135339081288,1.0,17.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,cal:calendar_1,calendar,0.0033609003,0.0029137340490706263,0.003782903152750805,-1.0,23.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,cal:calendar_2,calendar,0.0016971402,0.0014339854475110768,0.001959975378122181,-1.0,26.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,cal:calendar_3,calendar,0.0023547544,0.0020277276751585306,0.0026804539433214814,-1.0,25.0
+graph_wavenet_1000m,Graph WaveNet+,1000,all,all,cal:calendar_4,calendar,0.0029500183,0.0025092447875067593,0.0034015905344858765,-1.0,24.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,log1p_count,own history,0.049499497,0.04916999852284789,0.04985269140452146,1.0,6.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,hot_flag,own history,0.021054953,0.020718227280303834,0.02141079413704574,-1.0,16.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,nb1_mean_log1p,neighbour history,0.058946982,0.0585700074210763,0.059338482189923526,1.0,5.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,nb2_mean_log1p,neighbour history,0.04267459,0.04198639830574393,0.04334631534293294,1.0,10.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,nb1_hot_frac,neighbour history,0.04473136,0.04405181212350726,0.0454326949082315,1.0,8.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,nb2_hot_frac,neighbour history,0.040950183,0.04030871270224452,0.0416272628121078,1.0,11.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,eligible,own history,0.025441231,0.02526525123976171,0.025602921145036817,-1.0,15.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,share,own history,0.0445133,0.044066553097218276,0.044948178622871635,1.0,9.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,log1p_mean_4w,own history,0.09720772,0.09657935462892056,0.0979290122166276,1.0,3.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,log1p_mean_12w,own history,0.07841615,0.07747927233576775,0.07951652519404888,1.0,4.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,log1p_mean_52w,own history,0.12795375,0.127198451384902,0.1286956939846277,1.0,1.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,hot_freq_52w,own history,0.047648873,0.046975931990891694,0.048331983759999274,-1.0,7.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,static:x_c_km,static,0.012544514,0.012437999388203025,0.012639038776978851,1.0,21.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,static:y_c_km,static,0.015225901,0.015080993855372071,0.015362440678291022,1.0,20.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,static:dist_center_km,static,0.017622346,0.0173146806191653,0.017915097484365105,-1.0,19.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,static:dist_loop_km,static,0.017988285,0.01785870105959475,0.01810967903584242,1.0,18.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,static:dist_ohare_km,static,0.010671467,0.01055272480007261,0.010781398811377584,-1.0,22.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,static:lr_mean_count,static,0.037140537,0.036646016407758,0.03761489717289805,1.0,12.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,static:lr_hot_freq,static,0.11290745,0.11170937735587358,0.11404308658093214,1.0,2.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,static:nb1_lr_mean,static,0.032456074,0.03214741237461567,0.03274542521685362,-1.0,13.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,static:nb2_lr_mean,static,0.03053982,0.030043581314384938,0.030993565171957015,-1.0,14.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,static:local_conc,static,0.020628778,0.020565525488927962,0.020688217412680388,1.0,17.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,cal:calendar_1,calendar,0.0026561131,0.0021920067258179186,0.0031571573636028916,-1.0,25.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,cal:calendar_2,calendar,0.0033635509,0.002697358460864052,0.003942507365718484,1.0,24.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,cal:calendar_3,calendar,0.0012297713,0.0009696679888293147,0.001493616632069461,-1.0,26.0
+graph_wavenet_250m,Graph WaveNet+,250,all,validation,cal:calendar_4,calendar,0.005986761,0.004825366253498942,0.007028392609208822,-1.0,23.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,log1p_count,own history,0.049004,0.048586105927824974,0.049407510459423064,1.0,6.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,hot_flag,own history,0.02012118,0.019708224618807436,0.020526439836248755,-1.0,17.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,nb1_mean_log1p,neighbour history,0.05717137,0.05666776252910495,0.05771469222381711,1.0,5.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,nb2_mean_log1p,neighbour history,0.04071321,0.03993962937965989,0.04147885832935572,1.0,10.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,nb1_hot_frac,neighbour history,0.042392313,0.04154586168006062,0.04324394166469574,1.0,9.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,nb2_hot_frac,neighbour history,0.039172735,0.038311949092894794,0.04003426693379879,1.0,11.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,eligible,own history,0.02594083,0.025777468597516416,0.026093199942260982,-1.0,15.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,share,own history,0.0467414,0.04626127257943154,0.04722553491592407,1.0,8.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,log1p_mean_4w,own history,0.09593577,0.09508090019226074,0.09684318583458662,1.0,3.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,log1p_mean_12w,own history,0.07648295,0.07539725117385387,0.07758470568805934,1.0,4.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,log1p_mean_52w,own history,0.12861043,0.12731405049562455,0.12977731674909593,1.0,1.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,hot_freq_52w,own history,0.048069015,0.04734608177095652,0.04871909273788333,-1.0,7.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,static:x_c_km,static,0.012744036,0.012649449286982417,0.012828847020864486,1.0,21.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,static:y_c_km,static,0.015394359,0.015258132293820382,0.015518659073859454,1.0,20.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,static:dist_center_km,static,0.018270731,0.017933775065466763,0.018594156159088014,-1.0,19.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,static:dist_loop_km,static,0.01849401,0.018289731815457344,0.018693469278514386,1.0,18.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,static:dist_ohare_km,static,0.010926991,0.010809824033640326,0.011036253930069507,-1.0,22.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,static:lr_mean_count,static,0.038694862,0.03816046761348844,0.03918753163889051,1.0,12.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,static:lr_hot_freq,static,0.11569047,0.11455938555300235,0.11672679260373116,1.0,2.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,static:nb1_lr_mean,static,0.033353385,0.03301162915304303,0.03364681508392096,-1.0,13.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,static:nb2_lr_mean,static,0.031836268,0.0312570858746767,0.03241246696561575,-1.0,14.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,static:local_conc,static,0.020997154,0.020944039709866046,0.02105450304225087,1.0,16.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,cal:calendar_1,calendar,0.0027919915,0.002256724069593474,0.0033096744096837937,-1.0,25.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,cal:calendar_2,calendar,0.0033177722,0.002655566349858418,0.003907215455546975,1.0,24.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,cal:calendar_3,calendar,0.0013651255,0.0010508558567380532,0.001682237582281232,-1.0,26.0
+graph_wavenet_250m,Graph WaveNet+,250,all,test,cal:calendar_4,calendar,0.0057675825,0.004521229607053101,0.006987568328622728,1.0,23.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,log1p_count,own history,0.049265977,0.04899460142478347,0.04954081885516644,1.0,6.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,hot_flag,own history,0.02061449,0.02031549490056932,0.020909955957904458,-1.0,17.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,nb1_mean_log1p,neighbour history,0.05810964,0.05770510127767921,0.05850506322458386,1.0,5.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,nb2_mean_log1p,neighbour history,0.041750323,0.04116032114252448,0.042346759140491484,1.0,10.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,nb1_hot_frac,neighbour history,0.04362936,0.04294949769973755,0.04426459977403283,1.0,9.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,nb2_hot_frac,neighbour history,0.040112656,0.03949398342519998,0.04071484124287963,1.0,11.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,eligible,own history,0.025676467,0.025536195375025272,0.025809457059949636,-1.0,15.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,share,own history,0.04556374,0.04512846926227212,0.045993303135037425,1.0,8.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,log1p_mean_4w,own history,0.09660664,0.09602319225668907,0.09721301458775997,1.0,3.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,log1p_mean_12w,own history,0.07750416,0.07671042568981648,0.07838443741202354,1.0,4.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,log1p_mean_52w,own history,0.12826273,0.12753619328141214,0.12902572378516197,1.0,1.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,hot_freq_52w,own history,0.04784688,0.04734837738797069,0.048337874561548234,-1.0,7.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,static:x_c_km,static,0.012638286,0.012562167993746699,0.012712982599623501,1.0,21.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,static:y_c_km,static,0.015305292,0.015202955296263098,0.015409357124008238,1.0,20.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,static:dist_center_km,static,0.017928055,0.017679008515551688,0.018172971485182644,-1.0,19.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,static:dist_loop_km,static,0.018226562,0.018086065258830785,0.018371823336929084,1.0,18.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,static:dist_ohare_km,static,0.010792003,0.010700450488366186,0.010884674289263785,-1.0,22.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,static:lr_mean_count,static,0.037875216,0.03745792917907238,0.03830428086221218,1.0,12.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,static:lr_hot_freq,static,0.114217184,0.11328724250197411,0.11510374210774899,1.0,2.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,static:nb1_lr_mean,static,0.032880355,0.0326161814853549,0.03313303310424089,-1.0,13.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,static:nb2_lr_mean,static,0.031152138,0.030727219115942717,0.03158431714400649,-1.0,14.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,static:local_conc,static,0.020802425,0.02073329072445631,0.020864655124023558,1.0,16.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,cal:calendar_1,calendar,0.0027203273,0.0023315559898037463,0.0030726694734767076,-1.0,25.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,cal:calendar_2,calendar,0.003342047,0.002877949154935777,0.0037973486876580866,1.0,24.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,cal:calendar_3,calendar,0.0012936709,0.0010819104820257053,0.0015081120072863996,-1.0,26.0
+graph_wavenet_250m,Graph WaveNet+,250,all,all,cal:calendar_4,calendar,0.005883354,0.004984093271195889,0.006797003967221826,1.0,23.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,log1p_count,own history,0.049785793,0.04936368009075522,0.05025224769487977,1.0,11.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,hot_flag,own history,0.044819728,0.044620771706104276,0.04502065405249596,-1.0,12.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,nb1_mean_log1p,neighbour history,0.052241683,0.05160328513011336,0.052933772932738064,1.0,7.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,nb2_mean_log1p,neighbour history,0.050304275,0.0498152282088995,0.05082962922751903,1.0,9.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,nb1_hot_frac,neighbour history,0.05107284,0.05072436407208443,0.05142677146941423,1.0,8.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,nb2_hot_frac,neighbour history,0.03647303,0.03630402972921729,0.03664070116356015,1.0,13.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,eligible,own history,0.016807115,0.016684386366978287,0.016919401939958334,-1.0,18.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,share,own history,0.061375473,0.06096818596124649,0.06178191127255559,1.0,6.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,log1p_mean_4w,own history,0.09163318,0.09072749894112349,0.09261198937892914,1.0,3.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,log1p_mean_12w,own history,0.0934011,0.09233309477567672,0.0946336805820465,1.0,2.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,log1p_mean_52w,own history,0.10536154,0.10463154129683971,0.10608160514384508,1.0,1.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,hot_freq_52w,own history,0.07305443,0.07272889986634254,0.0734175095334649,1.0,5.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,static:x_c_km,static,0.0088500455,0.008753058034926653,0.008941676304675638,-1.0,21.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,static:y_c_km,static,0.0082207145,0.008177413744851947,0.008263107528910041,1.0,22.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,static:dist_center_km,static,0.010333302,0.010291011771187186,0.010379439569078386,1.0,20.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,static:dist_loop_km,static,0.019969475,0.0196928353048861,0.020230600703507663,-1.0,15.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,static:dist_ohare_km,static,0.01447929,0.014361547725275158,0.014594760327599942,-1.0,19.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,static:lr_mean_count,static,0.049813226,0.04947027415037155,0.05013565216213465,1.0,10.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,static:lr_hot_freq,static,0.08541715,0.0847484216094017,0.08606537599116564,1.0,4.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,static:nb1_lr_mean,static,0.01936231,0.019197769928723574,0.019511916767805816,-1.0,16.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,static:nb2_lr_mean,static,0.031600684,0.031257152836769816,0.03191450443118811,-1.0,14.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,static:local_conc,static,0.017707828,0.017492017615586518,0.01791979083791375,1.0,17.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,cal:calendar_1,calendar,0.0014302687,0.0011612128815613686,0.0017073723487555982,-1.0,25.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,cal:calendar_2,calendar,0.0013683522,0.00108341098530218,0.0016283358301734552,-1.0,26.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,cal:calendar_3,calendar,0.0021900234,0.001758847400196828,0.002604841365246102,-1.0,24.0
+graph_wavenet_500m,Graph WaveNet+,500,all,validation,cal:calendar_4,calendar,0.0029271941,0.0023548637167550624,0.0034511056321207432,1.0,23.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,log1p_count,own history,0.048099224,0.04752080198377371,0.048647553008049724,1.0,11.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,hot_flag,own history,0.045886237,0.045660779997706416,0.04612821042537689,-1.0,12.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,nb1_mean_log1p,neighbour history,0.04917116,0.04821642264723778,0.05012360895052552,1.0,9.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,nb2_mean_log1p,neighbour history,0.048447087,0.04769608424976468,0.049166444968432185,1.0,10.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,nb1_hot_frac,neighbour history,0.052408606,0.05218026926741004,0.052643675543367865,1.0,7.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,nb2_hot_frac,neighbour history,0.03706919,0.036790499743074176,0.03734936472028494,1.0,13.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,eligible,own history,0.017058993,0.016992817306891082,0.017121606273576617,-1.0,18.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,share,own history,0.06350391,0.06309960409998894,0.06388213410973549,1.0,6.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,log1p_mean_4w,own history,0.08840874,0.0874406199902296,0.08942668922245503,1.0,3.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,log1p_mean_12w,own history,0.08991977,0.08892228826880455,0.09095959085971117,1.0,2.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,log1p_mean_52w,own history,0.10542315,0.10422002468258143,0.10654925722628832,1.0,1.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,hot_freq_52w,own history,0.07527322,0.07488940618932247,0.0756370972841978,1.0,5.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,static:x_c_km,static,0.009277356,0.009153535799123346,0.009398058126680552,-1.0,21.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,static:y_c_km,static,0.0081233755,0.008093633316457271,0.008152637863531709,1.0,22.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,static:dist_center_km,static,0.0103559345,0.010306913265958428,0.010402000206522644,1.0,20.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,static:dist_loop_km,static,0.020843305,0.020612694323062897,0.021067430172115563,-1.0,15.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,static:dist_ohare_km,static,0.01451305,0.014443197543732822,0.014580705296248197,-1.0,19.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,static:lr_mean_count,static,0.05078459,0.05014307210221887,0.05138943651691079,1.0,8.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,static:lr_hot_freq,static,0.08633024,0.08536313585937023,0.08725116793066263,1.0,4.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,static:nb1_lr_mean,static,0.019850215,0.019705182826146483,0.019985073432326316,-1.0,16.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,static:nb2_lr_mean,static,0.03291131,0.03265404542908072,0.0331608428619802,-1.0,14.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,static:local_conc,static,0.018070025,0.017889284854754807,0.018250109255313875,1.0,17.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,cal:calendar_1,calendar,0.0014364696,0.0011823483073385432,0.0017239118576981127,-1.0,26.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,cal:calendar_2,calendar,0.0015939398,0.0012633201171411202,0.0019239852408645675,1.0,25.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,cal:calendar_3,calendar,0.0023584377,0.0018870008876547217,0.0028295740659814326,-1.0,24.0
+graph_wavenet_500m,Graph WaveNet+,500,all,test,cal:calendar_4,calendar,0.002882463,0.0022517022851388903,0.0035193675430491567,-1.0,23.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,log1p_count,own history,0.049002845,0.04856244698166847,0.049422633554786446,1.0,11.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,hot_flag,own history,0.045318503,0.045122139621526,0.045532265491783616,-1.0,12.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,nb1_mean_log1p,neighbour history,0.050813913,0.05010718358680606,0.05151295866817236,1.0,8.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,nb2_mean_log1p,neighbour history,0.049438566,0.04893377777189016,0.049941436201334,1.0,10.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,nb1_hot_frac,neighbour history,0.05169564,0.051405323389917615,0.05197581117972731,1.0,7.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,nb2_hot_frac,neighbour history,0.0367506,0.03658474767580629,0.036940580885857346,1.0,13.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,eligible,own history,0.01692433,0.016842273948714136,0.01699875611811876,-1.0,18.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,share,own history,0.06236221,0.06193846566602588,0.06275090742856264,1.0,6.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,log1p_mean_4w,own history,0.090132155,0.08926429245620966,0.09093760289251804,1.0,3.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,log1p_mean_12w,own history,0.0917796,0.09087224509567023,0.09273523837327957,1.0,2.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,log1p_mean_52w,own history,0.1053907,0.10470621194690466,0.10611908081918955,1.0,1.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,hot_freq_52w,own history,0.074087664,0.07370082717388868,0.07447297908365727,1.0,5.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,static:x_c_km,static,0.009048413,0.008957519824616612,0.009138925233855844,-1.0,21.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,static:y_c_km,static,0.008175321,0.008145778649486601,0.008206550288014114,1.0,22.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,static:dist_center_km,static,0.010343409,0.01031140226405114,0.010377062927000224,1.0,20.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,static:dist_loop_km,static,0.02037648,0.020163969416171313,0.020593843329697846,-1.0,15.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,static:dist_ohare_km,static,0.014493548,0.014417784241959452,0.01456791739910841,-1.0,19.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,static:lr_mean_count,static,0.05026588,0.04989146376028657,0.05061595104634762,1.0,9.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,static:lr_hot_freq,static,0.08584086,0.08522312566637993,0.08642984889447689,1.0,4.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,static:nb1_lr_mean,static,0.019591236,0.019462790107354522,0.019714515190571547,-1.0,16.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,static:nb2_lr_mean,static,0.032211717,0.0319274595938623,0.032499495055526496,-1.0,14.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,static:local_conc,static,0.017875472,0.01771352393552661,0.018030376452952624,1.0,17.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,cal:calendar_1,calendar,0.0014326838,0.0012216496164910496,0.0016400497872382403,-1.0,26.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,cal:calendar_2,calendar,0.0014735349,0.0012567378027597443,0.0016941787907853723,-1.0,25.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,cal:calendar_3,calendar,0.002268466,0.0019227964570745827,0.0025884102855343372,-1.0,24.0
+graph_wavenet_500m,Graph WaveNet+,500,all,all,cal:calendar_4,calendar,0.0029062002,0.002452038595220074,0.0033647374133579434,-1.0,23.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,log1p_count,own history,0.083384514,0.08325454406440258,0.0835253058001399,1.0,5.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,hot_flag,own history,0.06599404,0.06561482585966587,0.06632710881531238,1.0,9.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,nb1_mean_log1p,neighbour history,0.06677042,0.06642195526510478,0.06713017765432597,1.0,7.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,nb2_mean_log1p,neighbour history,0.06608076,0.06507877185940743,0.06716873198747635,-1.0,8.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,nb1_hot_frac,neighbour history,0.06580504,0.0654068572446704,0.06618117149919271,1.0,10.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,nb2_hot_frac,neighbour history,0.05479679,0.054437231924384835,0.05514006074517965,1.0,11.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,eligible,own history,0.03695953,0.03672729646787047,0.03718628529459238,-1.0,12.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,share,own history,0.122610986,0.12216079067438841,0.1231044640764594,1.0,1.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,log1p_mean_4w,own history,0.0919229,0.0915720971301198,0.09225761592388153,1.0,2.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,log1p_mean_12w,own history,0.08529224,0.08482804521918297,0.08575835451483727,1.0,4.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,log1p_mean_52w,own history,0.070745975,0.07044844198971986,0.07105808630585671,1.0,6.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,hot_freq_52w,own history,0.08845764,0.08817376792430878,0.08874957263469696,1.0,3.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,static:x_c_km,static,0.004959459,0.004891132691409439,0.0050397600745782254,1.0,20.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,static:y_c_km,static,0.0053669433,0.005271010205615312,0.00547714022686705,-1.0,19.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,static:dist_center_km,static,0.004497225,0.0044679650920443235,0.004526632558554411,1.0,22.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,static:dist_loop_km,static,0.0060179573,0.005966939916834235,0.0060748719610273835,1.0,18.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,static:dist_ohare_km,static,0.004951726,0.004884542024228722,0.0050278909271582965,-1.0,21.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,static:lr_mean_count,static,0.022941327,0.02281551915220916,0.02308018603362143,1.0,13.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,static:lr_hot_freq,static,0.022088625,0.02198428539559245,0.02219173274934292,1.0,14.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,static:nb1_lr_mean,static,0.009661319,0.00959420930594206,0.009728136588819325,1.0,15.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,static:nb2_lr_mean,static,0.007007769,0.00695509749930352,0.007063194748479873,-1.0,16.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,static:local_conc,static,0.006716963,0.006587984331417829,0.006870031682774424,1.0,17.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,cal:calendar_1,calendar,0.0020279714,0.0016477726632729173,0.0024237012839876115,-1.0,24.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,cal:calendar_2,calendar,0.0010044472,0.0008020655630389228,0.0011888989916769787,-1.0,25.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,cal:calendar_3,calendar,0.0031112153,0.002519107441185042,0.0036880691011901947,-1.0,23.0
+stresnet_1000m,ST-ResNet+,1000,all,validation,cal:calendar_4,calendar,0.00082620763,0.000653392230742611,0.0009828269627178087,-1.0,26.0
+stresnet_1000m,ST-ResNet+,1000,all,test,log1p_count,own history,0.08257848,0.08247651979327202,0.08268372491002082,1.0,5.0
+stresnet_1000m,ST-ResNet+,1000,all,test,hot_flag,own history,0.06814251,0.06785123273730279,0.0684253454208374,1.0,7.0
+stresnet_1000m,ST-ResNet+,1000,all,test,nb1_mean_log1p,neighbour history,0.06638356,0.06614325195550919,0.0666584089398384,1.0,9.0
+stresnet_1000m,ST-ResNet+,1000,all,test,nb2_mean_log1p,neighbour history,0.063313216,0.06232806546613574,0.064336814917624,-1.0,10.0
+stresnet_1000m,ST-ResNet+,1000,all,test,nb1_hot_frac,neighbour history,0.06785286,0.06737472619861365,0.06827926523983478,1.0,8.0
+stresnet_1000m,ST-ResNet+,1000,all,test,nb2_hot_frac,neighbour history,0.056893323,0.05644939159974456,0.057330133859068155,1.0,11.0
+stresnet_1000m,ST-ResNet+,1000,all,test,eligible,own history,0.036017846,0.03589039267972112,0.03614098522812128,-1.0,12.0
+stresnet_1000m,ST-ResNet+,1000,all,test,share,own history,0.12229383,0.12192031443119049,0.12267493940889836,1.0,1.0
+stresnet_1000m,ST-ResNet+,1000,all,test,log1p_mean_4w,own history,0.09040851,0.09002177137881517,0.09079348538070917,1.0,2.0
+stresnet_1000m,ST-ResNet+,1000,all,test,log1p_mean_12w,own history,0.083503164,0.08297650478780269,0.08403201848268509,1.0,4.0
+stresnet_1000m,ST-ResNet+,1000,all,test,log1p_mean_52w,own history,0.06989857,0.06950482353568077,0.0702408380806446,1.0,6.0
+stresnet_1000m,ST-ResNet+,1000,all,test,hot_freq_52w,own history,0.089399874,0.08907710500061512,0.08967078477144241,1.0,3.0
+stresnet_1000m,ST-ResNet+,1000,all,test,static:x_c_km,static,0.004941015,0.004868908319622278,0.005009326955769211,1.0,21.0
+stresnet_1000m,ST-ResNet+,1000,all,test,static:y_c_km,static,0.0050970265,0.004971274908166378,0.005216691235546023,-1.0,19.0
+stresnet_1000m,ST-ResNet+,1000,all,test,static:dist_center_km,static,0.0046824696,0.0046407471410930155,0.004725031938869506,1.0,22.0
+stresnet_1000m,ST-ResNet+,1000,all,test,static:dist_loop_km,static,0.006270259,0.006218577304389327,0.00632147720316425,1.0,18.0
+stresnet_1000m,ST-ResNet+,1000,all,test,static:dist_ohare_km,static,0.0049646264,0.004917314148042351,0.005009070120286197,-1.0,20.0
+stresnet_1000m,ST-ResNet+,1000,all,test,static:lr_mean_count,static,0.02366612,0.02353401491418481,0.023784009041264653,1.0,13.0
+stresnet_1000m,ST-ResNet+,1000,all,test,static:lr_hot_freq,static,0.022634132,0.022502604778856038,0.022760406928136946,1.0,14.0
+stresnet_1000m,ST-ResNet+,1000,all,test,static:nb1_lr_mean,static,0.009951289,0.009874043776653707,0.010021316073834895,1.0,15.0
+stresnet_1000m,ST-ResNet+,1000,all,test,static:nb2_lr_mean,static,0.0074420776,0.007355552958324551,0.0075299276853911575,-1.0,16.0
+stresnet_1000m,ST-ResNet+,1000,all,test,static:local_conc,static,0.006722403,0.006655730656348169,0.006791215972043574,1.0,17.0
+stresnet_1000m,ST-ResNet+,1000,all,test,cal:calendar_1,calendar,0.002129958,0.0017219595960341395,0.002518650982528925,-1.0,24.0
+stresnet_1000m,ST-ResNet+,1000,all,test,cal:calendar_2,calendar,0.0009973884,0.000795300082245376,0.00120586350094527,-1.0,25.0
+stresnet_1000m,ST-ResNet+,1000,all,test,cal:calendar_3,calendar,0.0031661103,0.0025501785799860953,0.003797308588400483,-1.0,23.0
+stresnet_1000m,ST-ResNet+,1000,all,test,cal:calendar_4,calendar,0.00064938335,0.0004960341422702186,0.0007988465193193405,-1.0,26.0
+stresnet_1000m,ST-ResNet+,1000,all,all,log1p_count,own history,0.083004184,0.0828716492280364,0.08315878119319678,1.0,5.0
+stresnet_1000m,ST-ResNet+,1000,all,all,hot_flag,own history,0.06700551,0.06661573071032763,0.06738483887165785,1.0,7.0
+stresnet_1000m,ST-ResNet+,1000,all,all,nb1_mean_log1p,neighbour history,0.06658777,0.06633679866790772,0.0668386360630393,1.0,9.0
+stresnet_1000m,ST-ResNet+,1000,all,all,nb2_mean_log1p,neighbour history,0.06479166,0.06394532509148121,0.06562791857868433,-1.0,10.0
+stresnet_1000m,ST-ResNet+,1000,all,all,nb1_hot_frac,neighbour history,0.06676755,0.0663406427949667,0.06716681104153395,1.0,8.0
+stresnet_1000m,ST-ResNet+,1000,all,all,nb2_hot_frac,neighbour history,0.055778876,0.055370765179395674,0.05616788947954774,1.0,11.0
+stresnet_1000m,ST-ResNet+,1000,all,all,eligible,own history,0.036520895,0.03632667465135455,0.036720098555088045,-1.0,12.0
+stresnet_1000m,ST-ResNet+,1000,all,all,share,own history,0.12245783,0.12214346304535866,0.12276953924447298,1.0,1.0
+stresnet_1000m,ST-ResNet+,1000,all,all,log1p_mean_4w,own history,0.091211535,0.09087961073964834,0.09156571738421918,1.0,2.0
+stresnet_1000m,ST-ResNet+,1000,all,all,log1p_mean_12w,own history,0.08445313,0.08403424359858036,0.08491020761430264,1.0,4.0
+stresnet_1000m,ST-ResNet+,1000,all,all,log1p_mean_52w,own history,0.07034988,0.0700858173891902,0.0706118818372488,1.0,6.0
+stresnet_1000m,ST-ResNet+,1000,all,all,hot_freq_52w,own history,0.08889818,0.08864311445504428,0.08914429228752851,1.0,3.0
+stresnet_1000m,ST-ResNet+,1000,all,all,static:x_c_km,static,0.0049508302,0.004903876618482172,0.005006561730988323,1.0,21.0
+stresnet_1000m,ST-ResNet+,1000,all,all,static:y_c_km,static,0.0052411878,0.005158493819180876,0.005333562102168799,-1.0,19.0
+stresnet_1000m,ST-ResNet+,1000,all,all,static:dist_center_km,static,0.0045832726,0.004546439903788268,0.004619693278800696,1.0,22.0
+stresnet_1000m,ST-ResNet+,1000,all,all,static:dist_loop_km,static,0.006135024,0.0060815538978204135,0.006186180736403912,1.0,18.0
+stresnet_1000m,ST-ResNet+,1000,all,all,static:dist_ohare_km,static,0.00495765,0.0049164199735969305,0.005004611820913852,-1.0,20.0
+stresnet_1000m,ST-ResNet+,1000,all,all,static:lr_mean_count,static,0.023278175,0.023142083641141654,0.0234053089749068,1.0,13.0
+stresnet_1000m,ST-ResNet+,1000,all,all,static:lr_hot_freq,static,0.022342758,0.022230696864426136,0.02245078291743994,1.0,14.0
+stresnet_1000m,ST-ResNet+,1000,all,all,static:nb1_lr_mean,static,0.009797465,0.009728653635829688,0.00985588280018419,1.0,15.0
+stresnet_1000m,ST-ResNet+,1000,all,all,static:nb2_lr_mean,static,0.007210929,0.00713184381602332,0.007289009913802147,-1.0,16.0
+stresnet_1000m,ST-ResNet+,1000,all,all,static:local_conc,static,0.006719655,0.0066461908747442065,0.006807642395142466,1.0,17.0
+stresnet_1000m,ST-ResNet+,1000,all,all,cal:calendar_1,calendar,0.0020751674,0.0017680427205050363,0.0023478775576222686,-1.0,24.0
+stresnet_1000m,ST-ResNet+,1000,all,all,cal:calendar_2,calendar,0.0010006198,0.0008518407121300697,0.0011512474447954446,-1.0,25.0
+stresnet_1000m,ST-ResNet+,1000,all,all,cal:calendar_3,calendar,0.0031370127,0.002677654958097264,0.003592834586743265,-1.0,23.0
+stresnet_1000m,ST-ResNet+,1000,all,all,cal:calendar_4,calendar,0.0007432517,0.0006270906742429361,0.0008635605874587781,-1.0,26.0
+stresnet_250m,ST-ResNet+,250,all,validation,log1p_count,own history,0.07632343,0.07606123499572277,0.0765348544344306,1.0,5.0
+stresnet_250m,ST-ResNet+,250,all,validation,hot_flag,own history,0.035984132,0.03564990181475878,0.03633511299267411,-1.0,12.0
+stresnet_250m,ST-ResNet+,250,all,validation,nb1_mean_log1p,neighbour history,0.06937427,0.06880830582231283,0.0699555417522788,1.0,6.0
+stresnet_250m,ST-ResNet+,250,all,validation,nb2_mean_log1p,neighbour history,0.050292388,0.049768623895943165,0.050823364034295083,1.0,9.0
+stresnet_250m,ST-ResNet+,250,all,validation,nb1_hot_frac,neighbour history,0.046366703,0.04604247929528356,0.04669227795675397,1.0,10.0
+stresnet_250m,ST-ResNet+,250,all,validation,nb2_hot_frac,neighbour history,0.043395873,0.04284000312909484,0.04394150488078594,1.0,11.0
+stresnet_250m,ST-ResNet+,250,all,validation,eligible,own history,0.06863765,0.06760271862149239,0.06962035074830056,-1.0,7.0
+stresnet_250m,ST-ResNet+,250,all,validation,share,own history,0.06784297,0.06709665097296239,0.06855626441538334,1.0,8.0
+stresnet_250m,ST-ResNet+,250,all,validation,log1p_mean_4w,own history,0.088631876,0.08824607655405999,0.08900923803448677,1.0,4.0
+stresnet_250m,ST-ResNet+,250,all,validation,log1p_mean_12w,own history,0.102811776,0.10210206303745509,0.10362265687435865,1.0,1.0
+stresnet_250m,ST-ResNet+,250,all,validation,log1p_mean_52w,own history,0.099330395,0.09869841076433658,0.09992830269038677,1.0,2.0
+stresnet_250m,ST-ResNet+,250,all,validation,hot_freq_52w,own history,0.08914789,0.08821271844208241,0.09008179921656848,1.0,3.0
+stresnet_250m,ST-ResNet+,250,all,validation,static:x_c_km,static,0.0073183626,0.007272602047305554,0.007361378276254982,1.0,20.0
+stresnet_250m,ST-ResNet+,250,all,validation,static:y_c_km,static,0.0074357013,0.007384743622969836,0.0074839660315774385,-1.0,19.0
+stresnet_250m,ST-ResNet+,250,all,validation,static:dist_center_km,static,0.0049975426,0.0049707685713656245,0.005024034297093749,1.0,23.0
+stresnet_250m,ST-ResNet+,250,all,validation,static:dist_loop_km,static,0.006507737,0.0064813484437763694,0.006534566357731819,1.0,21.0
+stresnet_250m,ST-ResNet+,250,all,validation,static:dist_ohare_km,static,0.008658974,0.008569226437248289,0.008739487547427417,-1.0,18.0
+stresnet_250m,ST-ResNet+,250,all,validation,static:lr_mean_count,static,0.035729993,0.03556876629590988,0.03588117221370339,1.0,13.0
+stresnet_250m,ST-ResNet+,250,all,validation,static:lr_hot_freq,static,0.03396904,0.03382287546992302,0.03409970235079527,1.0,14.0
+stresnet_250m,ST-ResNet+,250,all,validation,static:nb1_lr_mean,static,0.015951626,0.015879980614408852,0.01602040845900774,1.0,16.0
+stresnet_250m,ST-ResNet+,250,all,validation,static:nb2_lr_mean,static,0.016001867,0.01591711132787168,0.01608623070642352,-1.0,15.0
+stresnet_250m,ST-ResNet+,250,all,validation,static:local_conc,static,0.011838421,0.01178029328584671,0.011894743610173463,1.0,17.0
+stresnet_250m,ST-ResNet+,250,all,validation,cal:calendar_1,calendar,0.0024117131,0.0019405081344302743,0.0029020414629485456,-1.0,25.0
+stresnet_250m,ST-ResNet+,250,all,validation,cal:calendar_2,calendar,0.0061232825,0.0049506188603118065,0.007108753535430878,-1.0,22.0
+stresnet_250m,ST-ResNet+,250,all,validation,cal:calendar_3,calendar,0.0010355394,0.0007956625500810333,0.0012934683909406886,-1.0,26.0
+stresnet_250m,ST-ResNet+,250,all,validation,cal:calendar_4,calendar,0.003880874,0.0031296604021918027,0.004546430078335106,-1.0,24.0
+stresnet_250m,ST-ResNet+,250,all,test,log1p_count,own history,0.07571038,0.07545585595071316,0.07595802396535874,1.0,5.0
+stresnet_250m,ST-ResNet+,250,all,test,hot_flag,own history,0.035148934,0.03474555080756545,0.035540213249623774,-1.0,12.0
+stresnet_250m,ST-ResNet+,250,all,test,nb1_mean_log1p,neighbour history,0.06832335,0.06772268544882536,0.06889789402484894,1.0,8.0
+stresnet_250m,ST-ResNet+,250,all,test,nb2_mean_log1p,neighbour history,0.049355824,0.04885948095470667,0.049862712156027555,1.0,9.0
+stresnet_250m,ST-ResNet+,250,all,test,nb1_hot_frac,neighbour history,0.046093076,0.04566848194226623,0.04652361199259758,1.0,10.0
+stresnet_250m,ST-ResNet+,250,all,test,nb2_hot_frac,neighbour history,0.043525685,0.0428822185844183,0.04419493554159999,1.0,11.0
+stresnet_250m,ST-ResNet+,250,all,test,eligible,own history,0.069474004,0.06850284710526466,0.0704319216310978,-1.0,7.0
+stresnet_250m,ST-ResNet+,250,all,test,share,own history,0.06967011,0.06895889863371849,0.07033006902784109,1.0,6.0
+stresnet_250m,ST-ResNet+,250,all,test,log1p_mean_4w,own history,0.088528164,0.08812850415706634,0.08893646169453859,1.0,4.0
+stresnet_250m,ST-ResNet+,250,all,test,log1p_mean_12w,own history,0.10188087,0.10113225392997265,0.10263638477772474,1.0,1.0
+stresnet_250m,ST-ResNet+,250,all,test,log1p_mean_52w,own history,0.101546645,0.10075876619666815,0.10225642863661051,1.0,2.0
+stresnet_250m,ST-ResNet+,250,all,test,hot_freq_52w,own history,0.09038067,0.08929553553462029,0.0912950986996293,1.0,3.0
+stresnet_250m,ST-ResNet+,250,all,test,static:x_c_km,static,0.0074045663,0.007343136647250503,0.007465581048745662,1.0,20.0
+stresnet_250m,ST-ResNet+,250,all,test,static:y_c_km,static,0.0074533545,0.007404374482575804,0.007498535944614559,-1.0,19.0
+stresnet_250m,ST-ResNet+,250,all,test,static:dist_center_km,static,0.0049656113,0.00494456613669172,0.004985896637663245,1.0,23.0
+stresnet_250m,ST-ResNet+,250,all,test,static:dist_loop_km,static,0.0064937077,0.00645462479442358,0.006534869712777436,1.0,21.0
+stresnet_250m,ST-ResNet+,250,all,test,static:dist_ohare_km,static,0.008626809,0.008570997300557793,0.008680919860489666,-1.0,18.0
+stresnet_250m,ST-ResNet+,250,all,test,static:lr_mean_count,static,0.03512791,0.03505333736538887,0.035199310444295404,1.0,13.0
+stresnet_250m,ST-ResNet+,250,all,test,static:lr_hot_freq,static,0.03357162,0.03351203454658389,0.03363335290923715,1.0,14.0
+stresnet_250m,ST-ResNet+,250,all,test,static:nb1_lr_mean,static,0.01580129,0.015768456738442183,0.015832917019724845,1.0,16.0
+stresnet_250m,ST-ResNet+,250,all,test,static:nb2_lr_mean,static,0.015867919,0.01580065400339663,0.015927887987345457,-1.0,15.0
+stresnet_250m,ST-ResNet+,250,all,test,static:local_conc,static,0.012048169,0.011992016923613846,0.012101918179541826,1.0,17.0
+stresnet_250m,ST-ResNet+,250,all,test,cal:calendar_1,calendar,0.0025388368,0.0020333029911853372,0.003019395127194002,-1.0,25.0
+stresnet_250m,ST-ResNet+,250,all,test,cal:calendar_2,calendar,0.0059374603,0.004786728450562805,0.006973086763173341,1.0,22.0
+stresnet_250m,ST-ResNet+,250,all,test,cal:calendar_3,calendar,0.0009972169,0.0007770184471155517,0.0012548533850349486,-1.0,26.0
+stresnet_250m,ST-ResNet+,250,all,test,cal:calendar_4,calendar,0.0035277717,0.002790204674238339,0.004232490377034992,1.0,24.0
+stresnet_250m,ST-ResNet+,250,all,all,log1p_count,own history,0.07603119,0.07583615556359291,0.07622657734900713,1.0,5.0
+stresnet_250m,ST-ResNet+,250,all,all,hot_flag,own history,0.03558652,0.03529331749305129,0.03587243910878897,-1.0,12.0
+stresnet_250m,ST-ResNet+,250,all,all,nb1_mean_log1p,neighbour history,0.06887451,0.06842400301247835,0.06931670177727937,1.0,7.0
+stresnet_250m,ST-ResNet+,250,all,all,nb2_mean_log1p,neighbour history,0.049845267,0.049443363305181266,0.05024124002084136,1.0,9.0
+stresnet_250m,ST-ResNet+,250,all,all,nb1_hot_frac,neighbour history,0.046236407,0.04594756318256259,0.04650350557640195,1.0,10.0
+stresnet_250m,ST-ResNet+,250,all,all,nb2_hot_frac,neighbour history,0.043459754,0.043009285163134334,0.04389318423345685,1.0,11.0
+stresnet_250m,ST-ResNet+,250,all,all,eligible,own history,0.06904032,0.06834182105958461,0.0697314167395234,-1.0,6.0
+stresnet_250m,ST-ResNet+,250,all,all,share,own history,0.06871483,0.06816519051790237,0.06929270327091216,1.0,8.0
+stresnet_250m,ST-ResNet+,250,all,all,log1p_mean_4w,own history,0.08858076,0.0882912626489997,0.08886881284415722,1.0,4.0
+stresnet_250m,ST-ResNet+,250,all,all,log1p_mean_12w,own history,0.10236803,0.10182908158749342,0.10296855196356773,1.0,1.0
+stresnet_250m,ST-ResNet+,250,all,all,log1p_mean_52w,own history,0.100384615,0.09977974109351635,0.10096885059028864,1.0,2.0
+stresnet_250m,ST-ResNet+,250,all,all,hot_freq_52w,own history,0.089735,0.08899733759462833,0.09042548704892397,1.0,3.0
+stresnet_250m,ST-ResNet+,250,all,all,static:x_c_km,static,0.0073593557,0.00731950115878135,0.007398915570229292,1.0,20.0
+stresnet_250m,ST-ResNet+,250,all,all,static:y_c_km,static,0.0074441233,0.007410674879793078,0.007479896070435643,-1.0,19.0
+stresnet_250m,ST-ResNet+,250,all,all,static:dist_center_km,static,0.0049820547,0.004964491410646588,0.005000662012025714,1.0,23.0
+stresnet_250m,ST-ResNet+,250,all,all,static:dist_loop_km,static,0.006500931,0.006478561391122639,0.006525946478359401,1.0,21.0
+stresnet_250m,ST-ResNet+,250,all,all,static:dist_ohare_km,static,0.008643522,0.008590420708060265,0.008696623449213802,-1.0,18.0
+stresnet_250m,ST-ResNet+,250,all,all,static:lr_mean_count,static,0.035441574,0.035327331908047196,0.03556711599230766,1.0,13.0
+stresnet_250m,ST-ResNet+,250,all,all,static:lr_hot_freq,static,0.033779126,0.03368363529443741,0.03387703187763691,1.0,14.0
+stresnet_250m,ST-ResNet+,250,all,all,static:nb1_lr_mean,static,0.015879685,0.015833088429644704,0.01592783136293292,1.0,16.0
+stresnet_250m,ST-ResNet+,250,all,all,static:nb2_lr_mean,static,0.015937941,0.015883137378841637,0.015998158510774373,-1.0,15.0
+stresnet_250m,ST-ResNet+,250,all,all,static:local_conc,static,0.011938139,0.0118887574179098,0.011986953020095826,1.0,17.0
+stresnet_250m,ST-ResNet+,250,all,all,cal:calendar_1,calendar,0.002472154,0.0020876325317658482,0.0028232349664904176,-1.0,25.0
+stresnet_250m,ST-ResNet+,250,all,all,cal:calendar_2,calendar,0.0060342825,0.005234186490997672,0.00684109185822308,1.0,22.0
+stresnet_250m,ST-ResNet+,250,all,all,cal:calendar_3,calendar,0.0010170772,0.0008393537777010351,0.001212773096631281,-1.0,26.0
+stresnet_250m,ST-ResNet+,250,all,all,cal:calendar_4,calendar,0.0037127899,0.0031705956032965334,0.004268649499863386,1.0,24.0
+stresnet_500m,ST-ResNet+,500,all,validation,log1p_count,own history,0.06447963,0.06427685096859932,0.06468910109251738,1.0,8.0
+stresnet_500m,ST-ResNet+,500,all,validation,hot_flag,own history,0.05073193,0.050515519455075264,0.05093203550204635,1.0,10.0
+stresnet_500m,ST-ResNet+,500,all,validation,nb1_mean_log1p,neighbour history,0.0725204,0.07194563504308463,0.07306112814694643,-1.0,6.0
+stresnet_500m,ST-ResNet+,500,all,validation,nb2_mean_log1p,neighbour history,0.07115678,0.07012899108231067,0.07222415376454591,-1.0,7.0
+stresnet_500m,ST-ResNet+,500,all,validation,nb1_hot_frac,neighbour history,0.056173,0.05584944728761911,0.056494762748479845,1.0,9.0
+stresnet_500m,ST-ResNet+,500,all,validation,nb2_hot_frac,neighbour history,0.048095692,0.04770441083237529,0.04847997454926371,1.0,11.0
+stresnet_500m,ST-ResNet+,500,all,validation,eligible,own history,0.03572741,0.03547937208786607,0.035951605159789325,-1.0,12.0
+stresnet_500m,ST-ResNet+,500,all,validation,share,own history,0.11489423,0.11420403253287077,0.1155254676938057,1.0,1.0
+stresnet_500m,ST-ResNet+,500,all,validation,log1p_mean_4w,own history,0.07671777,0.07636963371187448,0.0770816184580326,1.0,5.0
+stresnet_500m,ST-ResNet+,500,all,validation,log1p_mean_12w,own history,0.09212908,0.09152764473110438,0.09279965702444315,1.0,3.0
+stresnet_500m,ST-ResNet+,500,all,validation,log1p_mean_52w,own history,0.08072276,0.08019354157149791,0.08130628727376461,1.0,4.0
+stresnet_500m,ST-ResNet+,500,all,validation,hot_freq_52w,own history,0.09516052,0.09478837940841914,0.09551883339881898,1.0,2.0
+stresnet_500m,ST-ResNet+,500,all,validation,static:x_c_km,static,0.0072604646,0.0072213915293104945,0.007293433032464236,1.0,19.0
+stresnet_500m,ST-ResNet+,500,all,validation,static:y_c_km,static,0.0064964793,0.006429355766158551,0.006561067618895322,-1.0,21.0
+stresnet_500m,ST-ResNet+,500,all,validation,static:dist_center_km,static,0.0052900934,0.005250323202926665,0.005326429998967796,1.0,22.0
+stresnet_500m,ST-ResNet+,500,all,validation,static:dist_loop_km,static,0.006673003,0.006627771491184831,0.006725740386173129,-1.0,20.0
+stresnet_500m,ST-ResNet+,500,all,validation,static:dist_ohare_km,static,0.0077297017,0.007669482624623925,0.00779155264608562,-1.0,17.0
+stresnet_500m,ST-ResNet+,500,all,validation,static:lr_mean_count,static,0.032439355,0.032223047129809855,0.03264996986836195,1.0,14.0
+stresnet_500m,ST-ResNet+,500,all,validation,static:lr_hot_freq,static,0.03360678,0.03333841478452086,0.033868537098169324,1.0,13.0
+stresnet_500m,ST-ResNet+,500,all,validation,static:nb1_lr_mean,static,0.016325831,0.016233860189095138,0.016411436535418034,1.0,15.0
+stresnet_500m,ST-ResNet+,500,all,validation,static:nb2_lr_mean,static,0.01289289,0.01280479752458632,0.01298001331742853,-1.0,16.0
+stresnet_500m,ST-ResNet+,500,all,validation,static:local_conc,static,0.007498546,0.007370168867055327,0.007628777914214879,1.0,18.0
+stresnet_500m,ST-ResNet+,500,all,validation,cal:calendar_1,calendar,0.0011667293,0.0009121197828790173,0.0014368663250934333,-1.0,25.0
+stresnet_500m,ST-ResNet+,500,all,validation,cal:calendar_2,calendar,0.001464896,0.001182200715993531,0.0017025250795995816,-1.0,24.0
+stresnet_500m,ST-ResNet+,500,all,validation,cal:calendar_3,calendar,0.002063648,0.0016584790457272903,0.002460732834879309,-1.0,23.0
+stresnet_500m,ST-ResNet+,500,all,validation,cal:calendar_4,calendar,0.000582377,0.00045962424483150246,0.0006940653460333124,-1.0,26.0
+stresnet_500m,ST-ResNet+,500,all,test,log1p_count,own history,0.06314826,0.0629264822229743,0.06338992305099964,1.0,8.0
+stresnet_500m,ST-ResNet+,500,all,test,hot_flag,own history,0.051881924,0.051699311658740046,0.0520705764181912,1.0,10.0
+stresnet_500m,ST-ResNet+,500,all,test,nb1_mean_log1p,neighbour history,0.0700183,0.06935361064970494,0.07071410417556763,-1.0,6.0
+stresnet_500m,ST-ResNet+,500,all,test,nb2_mean_log1p,neighbour history,0.06801657,0.06683382838964462,0.06919331718236207,-1.0,7.0
+stresnet_500m,ST-ResNet+,500,all,test,nb1_hot_frac,neighbour history,0.057052802,0.056816039327532056,0.057305765058845284,1.0,9.0
+stresnet_500m,ST-ResNet+,500,all,test,nb2_hot_frac,neighbour history,0.04907899,0.04863473307341337,0.049524455517530444,1.0,11.0
+stresnet_500m,ST-ResNet+,500,all,test,eligible,own history,0.03541946,0.03518061991780996,0.035651268903166056,-1.0,12.0
+stresnet_500m,ST-ResNet+,500,all,test,share,own history,0.11762875,0.11699454635381698,0.11822810713201762,1.0,1.0
+stresnet_500m,ST-ResNet+,500,all,test,log1p_mean_4w,own history,0.075235166,0.07492797784507274,0.07555575128644705,1.0,5.0
+stresnet_500m,ST-ResNet+,500,all,test,log1p_mean_12w,own history,0.09034621,0.0897607633844018,0.09091922976076602,1.0,3.0
+stresnet_500m,ST-ResNet+,500,all,test,log1p_mean_52w,own history,0.080941625,0.08029925096780062,0.08157159499824047,1.0,4.0
+stresnet_500m,ST-ResNet+,500,all,test,hot_freq_52w,own history,0.0974854,0.09706172104924918,0.09786922410130501,1.0,2.0
+stresnet_500m,ST-ResNet+,500,all,test,static:x_c_km,static,0.0073277154,0.007250245474278927,0.007400590635370463,1.0,19.0
+stresnet_500m,ST-ResNet+,500,all,test,static:y_c_km,static,0.0065282783,0.00644125510007143,0.0066081432858482005,-1.0,21.0
+stresnet_500m,ST-ResNet+,500,all,test,static:dist_center_km,static,0.0053368495,0.0052969409618526695,0.005375282187014818,1.0,22.0
+stresnet_500m,ST-ResNet+,500,all,test,static:dist_loop_km,static,0.006941618,0.006888966029509902,0.0069938382599502805,-1.0,20.0
+stresnet_500m,ST-ResNet+,500,all,test,static:dist_ohare_km,static,0.0077636256,0.007669972244184464,0.007858253177255392,-1.0,18.0
+stresnet_500m,ST-ResNet+,500,all,test,static:lr_mean_count,static,0.032845493,0.032615639828145505,0.033079654723405835,1.0,14.0
+stresnet_500m,ST-ResNet+,500,all,test,static:lr_hot_freq,static,0.034061078,0.033774536196142436,0.034353071823716164,1.0,13.0
+stresnet_500m,ST-ResNet+,500,all,test,static:nb1_lr_mean,static,0.01671096,0.016620736615732313,0.016797941457480193,1.0,15.0
+stresnet_500m,ST-ResNet+,500,all,test,static:nb2_lr_mean,static,0.013327979,0.01324390631634742,0.013410486211068929,-1.0,16.0
+stresnet_500m,ST-ResNet+,500,all,test,static:local_conc,static,0.00779642,0.0076827867073006924,0.007914751581847668,1.0,17.0
+stresnet_500m,ST-ResNet+,500,all,test,cal:calendar_1,calendar,0.0012132843,0.0009527310437988489,0.0014616651431424543,-1.0,25.0
+stresnet_500m,ST-ResNet+,500,all,test,cal:calendar_2,calendar,0.001335174,0.0010758083284599707,0.0015754818072309716,-1.0,24.0
+stresnet_500m,ST-ResNet+,500,all,test,cal:calendar_3,calendar,0.0020480792,0.0016697037761332467,0.0024600662873126566,-1.0,23.0
+stresnet_500m,ST-ResNet+,500,all,test,cal:calendar_4,calendar,0.00050999824,0.0003936207380320411,0.0006284261529799551,-1.0,26.0
+stresnet_500m,ST-ResNet+,500,all,all,log1p_count,own history,0.06385354,0.0636153507977724,0.06408852804452181,1.0,8.0
+stresnet_500m,ST-ResNet+,500,all,all,hot_flag,own history,0.0512712,0.0510643657296896,0.0514801031909883,1.0,10.0
+stresnet_500m,ST-ResNet+,500,all,all,nb1_mean_log1p,neighbour history,0.07134563,0.07079222965985536,0.07187612242996692,-1.0,6.0
+stresnet_500m,ST-ResNet+,500,all,all,nb2_mean_log1p,neighbour history,0.069685504,0.06875248234719038,0.07058077491819859,-1.0,7.0
+stresnet_500m,ST-ResNet+,500,all,all,nb1_hot_frac,neighbour history,0.056585133,0.056328151188790795,0.05682137059047818,1.0,9.0
+stresnet_500m,ST-ResNet+,500,all,all,nb2_hot_frac,neighbour history,0.048557032,0.04822305254638195,0.04888011431321502,1.0,11.0
+stresnet_500m,ST-ResNet+,500,all,all,eligible,own history,0.035583664,0.035401944629848005,0.03575968341901899,-1.0,12.0
+stresnet_500m,ST-ResNet+,500,all,all,share,own history,0.11617903,0.11560612171888351,0.11675553899258376,1.0,1.0
+stresnet_500m,ST-ResNet+,500,all,all,log1p_mean_4w,own history,0.076021425,0.07570772748440505,0.07636041268706321,1.0,5.0
+stresnet_500m,ST-ResNet+,500,all,all,log1p_mean_12w,own history,0.09129133,0.09077542331069707,0.0918536303564906,1.0,3.0
+stresnet_500m,ST-ResNet+,500,all,all,log1p_mean_52w,own history,0.08082572,0.08038906212896109,0.08126833327114583,1.0,4.0
+stresnet_500m,ST-ResNet+,500,all,all,hot_freq_52w,own history,0.09625242,0.09582165628671646,0.09666932970285416,1.0,2.0
+stresnet_500m,ST-ResNet+,500,all,all,static:x_c_km,static,0.0072919875,0.007249994273297489,0.007337579526938498,1.0,19.0
+stresnet_500m,ST-ResNet+,500,all,all,static:y_c_km,static,0.006511317,0.006456391862593591,0.006565265916287899,-1.0,21.0
+stresnet_500m,ST-ResNet+,500,all,all,static:dist_center_km,static,0.0053120274,0.00528401379706338,0.005340749013703317,1.0,22.0
+stresnet_500m,ST-ResNet+,500,all,all,static:dist_loop_km,static,0.0067988713,0.006746908277273178,0.006850371323525906,-1.0,20.0
+stresnet_500m,ST-ResNet+,500,all,all,static:dist_ohare_km,static,0.007745575,0.007690569700207562,0.007799488177988678,-1.0,17.0
+stresnet_500m,ST-ResNet+,500,all,all,static:lr_mean_count,static,0.032629494,0.03246864303946495,0.03279504794627428,1.0,14.0
+stresnet_500m,ST-ResNet+,500,all,all,static:lr_hot_freq,static,0.033819716,0.03362020272761583,0.03402256481349468,1.0,13.0
+stresnet_500m,ST-ResNet+,500,all,all,static:nb1_lr_mean,static,0.016506677,0.016428784793242814,0.016585410619154573,1.0,15.0
+stresnet_500m,ST-ResNet+,500,all,all,static:nb2_lr_mean,static,0.0130972555,0.013016020017676055,0.013183128857053816,-1.0,16.0
+stresnet_500m,ST-ResNet+,500,all,all,static:local_conc,static,0.0076380395,0.007534825103357434,0.007733785081654787,1.0,18.0
+stresnet_500m,ST-ResNet+,500,all,all,cal:calendar_1,calendar,0.0011885506,0.0009901868965243922,0.0013799762236885726,-1.0,25.0
+stresnet_500m,ST-ResNet+,500,all,all,cal:calendar_2,calendar,0.0014039789,0.001210450829239562,0.0015985496924258767,-1.0,24.0
+stresnet_500m,ST-ResNet+,500,all,all,cal:calendar_3,calendar,0.002056454,0.0017585338384378702,0.0023580786830279974,-1.0,23.0
+stresnet_500m,ST-ResNet+,500,all,all,cal:calendar_4,calendar,0.00054847746,0.00045619283773703503,0.0006409300782252102,-1.0,26.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,log1p_count,own history,0.046791043,0.04651761036366224,0.047074048593640325,1.0,8.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,hot_flag,own history,0.04258646,0.0423569087870419,0.04281883668154478,-1.0,10.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,nb1_mean_log1p,neighbour history,0.044666708,0.04411655031144619,0.04520227489992976,-1.0,9.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,nb2_mean_log1p,neighbour history,0.035468925,0.034961975272744895,0.03596078688278794,-1.0,14.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,nb1_hot_frac,neighbour history,0.03068611,0.03041012422181666,0.030945446481928228,1.0,16.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,nb2_hot_frac,neighbour history,0.025404774,0.02518207090906799,0.025615817960351707,-1.0,17.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,eligible,own history,0.034721177,0.034153408370912075,0.03526328774169087,-1.0,15.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,share,own history,0.055100877,0.05467208083719015,0.055521536897867915,1.0,7.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,log1p_mean_4w,own history,0.042384654,0.042119293194264176,0.04264045283198357,1.0,11.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,log1p_mean_12w,own history,0.05673489,0.05622325194999576,0.057262687012553215,-1.0,6.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,log1p_mean_52w,own history,0.063205,0.06281692590564489,0.06359160374850034,-1.0,5.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,hot_freq_52w,own history,0.040942315,0.04067032188177109,0.04120032712817192,1.0,12.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,type_log1p_mean_4w,own history,0.086047895,0.08510819338262081,0.08696582913398743,1.0,2.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,type_log1p_mean_12w,own history,0.08029854,0.0794258363544941,0.08121754378080367,1.0,3.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,type_log1p_mean_52w,own history,0.095075585,0.09431070033460856,0.09577829893678427,1.0,1.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,type_hot_freq_52w,own history,0.072107725,0.0713926563039422,0.07280902229249478,1.0,4.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,static:x_c_km,static,0.0058447705,0.005772584734950214,0.0059184732381254435,-1.0,24.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,static:y_c_km,static,0.0039445125,0.003901337005663663,0.003986640390940011,1.0,28.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,static:dist_center_km,static,0.009372572,0.00932573531754315,0.009420869825407862,-1.0,21.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,static:dist_loop_km,static,0.0074105165,0.007361892750486732,0.007461177033837885,1.0,22.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,static:dist_ohare_km,static,0.0047349352,0.004685544420499355,0.00478580315830186,1.0,27.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,static:lr_mean_count,static,0.024846805,0.024754616804420947,0.02494414858520031,1.0,18.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,static:lr_hot_freq,static,0.03820498,0.03806095663458109,0.038351050950586794,1.0,13.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,static:nb1_lr_mean,static,0.014058695,0.01394655837211758,0.014170258934609593,1.0,20.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,static:nb2_lr_mean,static,0.018900814,0.018774155527353287,0.019025549991056323,1.0,19.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,static:local_conc,static,0.0073432536,0.007250424672383815,0.007441462110728025,-1.0,23.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,cal:calendar_1,calendar,0.0013424763,0.0011036151699954644,0.0015960985154379159,1.0,29.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,cal:calendar_2,calendar,0.005508388,0.004439632024150342,0.006416543608065694,-1.0,25.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,cal:calendar_3,calendar,0.001334431,0.001078593108104542,0.0015644850907847285,1.0,30.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,validation,cal:calendar_4,calendar,0.0049301176,0.003962883329950273,0.005803125735837966,-1.0,26.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,log1p_count,own history,0.045989726,0.04564389539882541,0.04633954204618931,1.0,8.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,hot_flag,own history,0.042913783,0.042697958275675775,0.043122374545782806,-1.0,10.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,nb1_mean_log1p,neighbour history,0.04428911,0.043675455078482625,0.04488773578777909,-1.0,9.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,nb2_mean_log1p,neighbour history,0.03636578,0.035839395690709354,0.03689991859719157,-1.0,14.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,nb1_hot_frac,neighbour history,0.030778551,0.030645956750959158,0.030921955499798058,1.0,16.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,nb2_hot_frac,neighbour history,0.025633788,0.025489853555336596,0.025762688461691143,-1.0,17.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,eligible,own history,0.03471405,0.03421320542693138,0.035231411643326285,-1.0,15.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,share,own history,0.055678427,0.05529544539749622,0.056057284399867055,1.0,7.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,log1p_mean_4w,own history,0.04185413,0.04159576520323753,0.04214432761073113,1.0,11.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,log1p_mean_12w,own history,0.055859458,0.055353479087352754,0.05640174988657236,-1.0,6.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,log1p_mean_52w,own history,0.06335237,0.06285507883876562,0.06381416842341422,-1.0,5.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,hot_freq_52w,own history,0.04108421,0.04079192560166121,0.04136367468163371,1.0,12.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,type_log1p_mean_4w,own history,0.08490342,0.08378569800406695,0.0859221626073122,1.0,2.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,type_log1p_mean_12w,own history,0.07955696,0.07859159372746945,0.08060332555323839,1.0,3.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,type_log1p_mean_52w,own history,0.096786894,0.09564030598849058,0.09782737884670496,1.0,1.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,type_hot_freq_52w,own history,0.07295277,0.07198734637349843,0.07375398874282837,1.0,4.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,static:x_c_km,static,0.0058948672,0.005848902929574251,0.005943292658776045,-1.0,24.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,static:y_c_km,static,0.0039452086,0.0039077883237041535,0.003980553522706032,1.0,28.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,static:dist_center_km,static,0.009220141,0.009169492591172456,0.00926912489812821,-1.0,21.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,static:dist_loop_km,static,0.0074223788,0.007386957912240177,0.007460568810347468,1.0,22.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,static:dist_ohare_km,static,0.0046964027,0.004662963724695146,0.004729531880002469,1.0,26.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,static:lr_mean_count,static,0.024804497,0.024720807932317256,0.02489846139214933,1.0,18.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,static:lr_hot_freq,static,0.038268123,0.03810279332101345,0.03843447156250477,1.0,13.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,static:nb1_lr_mean,static,0.014274825,0.014141965587623418,0.014386941748671233,1.0,20.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,static:nb2_lr_mean,static,0.019143326,0.018992865923792124,0.01927934233099222,1.0,19.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,static:local_conc,static,0.007172618,0.007090901141054928,0.00725703127682209,-1.0,23.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,cal:calendar_1,calendar,0.0013382015,0.0010915669641690328,0.0015963941114023328,1.0,30.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,cal:calendar_2,calendar,0.0052205226,0.004194661194924265,0.006157855875790119,1.0,25.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,cal:calendar_3,calendar,0.0013443768,0.0010968394984956832,0.001593519258312881,-1.0,29.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,test,cal:calendar_4,calendar,0.004541083,0.00357469943119213,0.005482064629904925,1.0,27.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,log1p_count,own history,0.046410874,0.04616074617952108,0.04665393065661192,1.0,8.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,hot_flag,own history,0.04274057,0.042563726752996446,0.04290245771408081,-1.0,10.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,nb1_mean_log1p,neighbour history,0.04448906,0.04407850569114089,0.04489802867174149,-1.0,9.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,nb2_mean_log1p,neighbour history,0.035895262,0.0354976961389184,0.03630192056298256,-1.0,14.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,nb1_hot_frac,neighbour history,0.030729815,0.03056518561206758,0.03088088035583496,1.0,16.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,nb2_hot_frac,neighbour history,0.025512991,0.025376199372112752,0.025650937389582396,-1.0,17.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,eligible,own history,0.03471821,0.034347199462354185,0.03509577894583345,-1.0,15.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,share,own history,0.055374335,0.05508254878222942,0.055701208859682085,1.0,7.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,log1p_mean_4w,own history,0.04213207,0.041922705341130496,0.04234744422137737,1.0,11.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,log1p_mean_12w,own history,0.056321025,0.055901757627725604,0.056746707577258346,-1.0,6.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,log1p_mean_52w,own history,0.063275374,0.06297054663300514,0.06358848009258508,-1.0,5.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,hot_freq_52w,own history,0.04100797,0.04081066204234958,0.041207640618085864,1.0,12.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,type_log1p_mean_4w,own history,0.085505344,0.08474683146923781,0.08622209504246711,1.0,2.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,type_log1p_mean_12w,own history,0.079948865,0.07922598961740732,0.08068223185837269,1.0,3.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,type_log1p_mean_52w,own history,0.09588628,0.09517023991793394,0.09659332185983657,1.0,1.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,type_hot_freq_52w,own history,0.07250954,0.07193519081920385,0.07306202966719866,1.0,4.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,static:x_c_km,static,0.005868412,0.005822956503834575,0.005912624986376613,-1.0,24.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,static:y_c_km,static,0.003944726,0.003916524804662913,0.003974154230672866,1.0,28.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,static:dist_center_km,static,0.009300076,0.009259373391978442,0.009342330065555871,-1.0,21.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,static:dist_loop_km,static,0.007415882,0.0073837676551193,0.0074480533134192225,1.0,22.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,static:dist_ohare_km,static,0.0047166874,0.00468545057810843,0.004748816334176809,1.0,27.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,static:lr_mean_count,static,0.024826387,0.02476246692240238,0.024891849467530848,1.0,18.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,static:lr_hot_freq,static,0.038234342,0.03811893658712506,0.03834974113851786,1.0,13.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,static:nb1_lr_mean,static,0.014160906,0.014075837656855583,0.014245766447857022,1.0,20.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,static:nb2_lr_mean,static,0.019015498,0.0189186355099082,0.0191183699760586,1.0,19.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,static:local_conc,static,0.007262266,0.007195363671053201,0.007333751930855214,-1.0,23.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,cal:calendar_1,calendar,0.0013404643,0.0011569655849598347,0.0015191944054095074,1.0,29.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,cal:calendar_2,calendar,0.005371956,0.004617368988692761,0.006108900997787714,1.0,25.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,cal:calendar_3,calendar,0.0013391605,0.001155037892749533,0.0015269182826159523,1.0,30.0
+stresnet_type_assault_500m,ST-ResNet+,500,ASSAULT,all,cal:calendar_4,calendar,0.0047456264,0.004013086343184114,0.005474701826460659,1.0,26.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,log1p_count,own history,0.049159963,0.04893443156033754,0.04937054319307208,1.0,8.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,hot_flag,own history,0.038556438,0.03833557041361928,0.03876655763015151,-1.0,14.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,nb1_mean_log1p,neighbour history,0.053573996,0.052984689082950356,0.05412295730784535,-1.0,7.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,nb2_mean_log1p,neighbour history,0.043600123,0.043074285797774794,0.044134055823087694,-1.0,12.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,nb1_hot_frac,neighbour history,0.035494898,0.03518731258809567,0.0357842992991209,1.0,15.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,nb2_hot_frac,neighbour history,0.025091091,0.024828557576984166,0.025324871018528938,-1.0,17.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,eligible,own history,0.048053887,0.047453133016824724,0.048586456757038834,-1.0,10.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,share,own history,0.048633847,0.0482395252212882,0.04899686649441719,1.0,9.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,log1p_mean_4w,own history,0.04735409,0.04716136306524277,0.04754149317741394,1.0,11.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,log1p_mean_12w,own history,0.059696544,0.05926595833152533,0.06013932283967734,-1.0,6.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,log1p_mean_52w,own history,0.067389734,0.06695323996245861,0.06782581247389316,-1.0,4.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,hot_freq_52w,own history,0.039687824,0.03940017381682992,0.039959287457168105,1.0,13.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,type_log1p_mean_4w,own history,0.095578074,0.09459738582372665,0.0965245958417654,1.0,1.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,type_log1p_mean_12w,own history,0.09104321,0.09013780392706394,0.0919964212924242,1.0,2.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,type_log1p_mean_52w,own history,0.08403029,0.08331945333629846,0.08471715357154608,1.0,3.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,type_hot_freq_52w,own history,0.06726039,0.06641656421124935,0.06810444239526987,1.0,5.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,static:x_c_km,static,0.0035751006,0.0035352394625078887,0.003612044278997928,-1.0,27.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,static:y_c_km,static,0.0028317235,0.0027956982143223287,0.0028651517059188336,-1.0,28.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,static:dist_center_km,static,0.0064001274,0.006364409136585892,0.006439231312833726,-1.0,22.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,static:dist_loop_km,static,0.004830819,0.004798083158675581,0.004865572554990649,1.0,24.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,static:dist_ohare_km,static,0.0036075953,0.003582762973383069,0.003628621465759352,-1.0,26.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,static:lr_mean_count,static,0.016477095,0.016416211938485505,0.01654139463789761,1.0,18.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,static:lr_hot_freq,static,0.025651416,0.025555361388251187,0.025749292364344,1.0,16.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,static:nb1_lr_mean,static,0.009914137,0.009802045859396457,0.010030070669017732,1.0,20.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,static:nb2_lr_mean,static,0.0134481415,0.013293630816042424,0.013599949888885021,1.0,19.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,static:local_conc,static,0.0044558686,0.004415984929073602,0.0044949043658562005,-1.0,25.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,cal:calendar_1,calendar,0.0013373717,0.0011071755434386432,0.0015794515726156532,1.0,29.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,cal:calendar_2,calendar,0.0064761788,0.005218008544761688,0.0075200848397798834,-1.0,21.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,cal:calendar_3,calendar,0.0012961935,0.0010342575114918873,0.001549399719806388,-1.0,30.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,validation,cal:calendar_4,calendar,0.0054938686,0.004417071444913745,0.006443020468577742,-1.0,23.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,log1p_count,own history,0.049040157,0.04878066591918469,0.0492704632692039,1.0,10.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,hot_flag,own history,0.038554262,0.038327154144644736,0.038767389673739674,-1.0,14.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,nb1_mean_log1p,neighbour history,0.05309676,0.05231123212724924,0.05381663152948022,-1.0,7.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,nb2_mean_log1p,neighbour history,0.044395905,0.043715620040893556,0.04505650196224451,-1.0,12.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,nb1_hot_frac,neighbour history,0.03560602,0.03541779369115829,0.03578511569648981,1.0,15.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,nb2_hot_frac,neighbour history,0.02503375,0.024927448062226177,0.025133728701621293,-1.0,17.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,eligible,own history,0.049049843,0.048474311642348764,0.049617485143244267,-1.0,9.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,share,own history,0.049052164,0.0487354620359838,0.049347884487360716,1.0,8.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,log1p_mean_4w,own history,0.04737695,0.04714913889765739,0.047619239147752526,1.0,11.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,log1p_mean_12w,own history,0.059338998,0.05883941147476435,0.059914291650056836,-1.0,6.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,log1p_mean_52w,own history,0.06786132,0.06737453006207943,0.06830875519663096,-1.0,5.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,hot_freq_52w,own history,0.039529447,0.03924327902495861,0.03979322528466582,1.0,13.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,type_log1p_mean_4w,own history,0.09456516,0.09348929766565561,0.09562048483639955,1.0,1.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,type_log1p_mean_12w,own history,0.09017374,0.08934522084891797,0.091114298440516,1.0,2.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,type_log1p_mean_52w,own history,0.084855735,0.08380751330405474,0.08577653244137765,1.0,3.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,type_hot_freq_52w,own history,0.06799089,0.0670814611017704,0.06882539037615061,1.0,4.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,static:x_c_km,static,0.0036371823,0.0035922466311603786,0.0036809212295338513,-1.0,26.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,static:y_c_km,static,0.0028213004,0.0027841325500048697,0.002855248423293233,-1.0,28.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,static:dist_center_km,static,0.0062526115,0.006208034860901534,0.006297472806181759,-1.0,21.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,static:dist_loop_km,static,0.0047522252,0.004717837669886649,0.004781873850151897,1.0,24.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,static:dist_ohare_km,static,0.0035959592,0.0035676563158631323,0.0036248835560400037,-1.0,27.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,static:lr_mean_count,static,0.016344354,0.01628115251660347,0.01640076716430485,1.0,18.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,static:lr_hot_freq,static,0.025348643,0.025243429001420736,0.025442944513633846,1.0,16.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,static:nb1_lr_mean,static,0.009905183,0.009773882129229606,0.010029706545174122,1.0,20.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,static:nb2_lr_mean,static,0.013359304,0.013162654009647667,0.013538052910007536,1.0,19.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,static:local_conc,static,0.0043791425,0.004343731666449457,0.004412161069922149,-1.0,25.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,cal:calendar_1,calendar,0.0013786714,0.0011265985202044248,0.0016341596783604473,1.0,29.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,cal:calendar_2,calendar,0.0062336936,0.005024710216093809,0.00735674622701481,1.0,22.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,cal:calendar_3,calendar,0.0013335781,0.0010508866369491443,0.001611967690405436,-1.0,30.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,test,cal:calendar_4,calendar,0.0051371064,0.004059129231609404,0.006219449418131262,1.0,23.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,log1p_count,own history,0.04910453,0.04892484378069639,0.04928213562816382,1.0,8.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,hot_flag,own history,0.038554713,0.03839474841952324,0.0387110773473978,-1.0,14.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,nb1_mean_log1p,neighbour history,0.05334885,0.05286666555330157,0.05382374599575997,-1.0,7.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,nb2_mean_log1p,neighbour history,0.043980118,0.04352328758686781,0.04442396080121398,-1.0,12.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,nb1_hot_frac,neighbour history,0.035547554,0.03534762868657708,0.035730569064617156,1.0,15.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,nb2_hot_frac,neighbour history,0.02506381,0.024916936038061978,0.025207888707518576,-1.0,17.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,eligible,own history,0.048527375,0.04809127328917384,0.04894219404086471,-1.0,10.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,share,own history,0.04883294,0.04857038473710418,0.04910065270960331,1.0,9.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,log1p_mean_4w,own history,0.04736616,0.04721421860158444,0.047527503687888384,1.0,11.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,log1p_mean_12w,own history,0.059527393,0.05916643841192126,0.059898372273892164,-1.0,6.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,log1p_mean_52w,own history,0.06761545,0.06728249248117209,0.06795691996812821,-1.0,4.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,hot_freq_52w,own history,0.039612353,0.03940735040232539,0.03980615902692079,1.0,13.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,type_log1p_mean_4w,own history,0.09509435,0.09436679985374212,0.09578395560383797,1.0,1.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,type_log1p_mean_12w,own history,0.09062734,0.0899665741249919,0.09131986126303673,1.0,2.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,type_log1p_mean_52w,own history,0.08442297,0.08381803836673499,0.08501239363104104,1.0,3.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,type_hot_freq_52w,own history,0.06760656,0.06696877554059029,0.06820241119712592,1.0,5.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,static:x_c_km,static,0.0036046084,0.0035723986220546067,0.003635382396169007,-1.0,26.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,static:y_c_km,static,0.0028267608,0.0027998858073260634,0.0028504036483354865,-1.0,28.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,static:dist_center_km,static,0.0063297623,0.006294474541209638,0.006365987774915993,-1.0,22.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,static:dist_loop_km,static,0.00479331,0.004767539771273732,0.004817747918423265,1.0,24.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,static:dist_ohare_km,static,0.0036020018,0.0035837571194861084,0.0036201432871166618,-1.0,27.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,static:lr_mean_count,static,0.016413966,0.016367753315716983,0.01645978041924536,1.0,18.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,static:lr_hot_freq,static,0.025507143,0.02542278366163373,0.02558551817201078,1.0,16.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,static:nb1_lr_mean,static,0.009909795,0.009820841439068317,0.009991247276775538,1.0,20.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,static:nb2_lr_mean,static,0.013405827,0.01328515459317714,0.013518302026204765,1.0,19.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,static:local_conc,static,0.004419214,0.004391327709890902,0.004447863309178501,-1.0,25.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,cal:calendar_1,calendar,0.0013569645,0.0011755177081795409,0.001536084752297029,1.0,29.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,cal:calendar_2,calendar,0.006360573,0.005480834911577403,0.007217492687050253,1.0,21.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,cal:calendar_3,calendar,0.0013138909,0.0011072610155679285,0.0015036083379527552,-1.0,30.0
+stresnet_type_battery_500m,ST-ResNet+,500,BATTERY,all,cal:calendar_4,calendar,0.0053238124,0.004515260143671184,0.0061460455879569055,1.0,23.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,log1p_count,own history,0.05094169,0.05051397169008851,0.05135561637580395,1.0,8.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,hot_flag,own history,0.04309323,0.04279905837029219,0.04338628500699997,-1.0,12.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,nb1_mean_log1p,neighbour history,0.048736345,0.04781442610546947,0.049667473416775465,1.0,9.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,nb2_mean_log1p,neighbour history,0.032076348,0.031339853256940844,0.032805292308330535,1.0,15.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,nb1_hot_frac,neighbour history,0.045800656,0.045360200107097626,0.04622470224276185,1.0,11.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,nb2_hot_frac,neighbour history,0.039231997,0.0388516828417778,0.039593967236578466,-1.0,14.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,eligible,own history,0.027882406,0.02733919727616012,0.028381704865023494,-1.0,16.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,share,own history,0.05431877,0.053801675140857694,0.054841925483196975,1.0,6.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,log1p_mean_4w,own history,0.04113378,0.04075440289452672,0.04147983491420746,-1.0,13.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,log1p_mean_12w,own history,0.056104396,0.055441971588879826,0.05681890789419412,-1.0,5.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,log1p_mean_52w,own history,0.06329644,0.06270692497491837,0.06390323378145694,-1.0,4.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,hot_freq_52w,own history,0.04818721,0.047635487839579584,0.048772613424807786,1.0,10.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,type_log1p_mean_4w,own history,0.11753335,0.11640831623226404,0.11862730160355568,1.0,1.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,type_log1p_mean_12w,own history,0.110783875,0.10962742771953345,0.11203340161591768,1.0,2.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,type_log1p_mean_52w,own history,0.073905885,0.07346271611750126,0.07434276901185513,1.0,3.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,type_hot_freq_52w,own history,0.051211227,0.05078138103708625,0.05163462534546852,1.0,7.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,static:x_c_km,static,0.0037386306,0.003679592121625319,0.003807066293666139,1.0,26.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,static:y_c_km,static,0.0053760386,0.005231536272913217,0.005526907136663794,1.0,23.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,static:dist_center_km,static,0.0059853294,0.005895285948645324,0.006077770830597728,-1.0,22.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,static:dist_loop_km,static,0.0061601806,0.006031639850698411,0.006290070014074445,1.0,21.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,static:dist_ohare_km,static,0.003153683,0.0030768383119720967,0.003239194629713893,-1.0,28.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,static:lr_mean_count,static,0.017039038,0.01687691700644791,0.017198394611477853,1.0,18.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,static:lr_hot_freq,static,0.020900495,0.020649547362700103,0.021138403052464127,1.0,17.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,static:nb1_lr_mean,static,0.00686021,0.006760681746527553,0.0069650232559069995,1.0,20.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,static:nb2_lr_mean,static,0.010421704,0.010241776402108372,0.010608588950708509,1.0,19.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,static:local_conc,static,0.004462167,0.004375810932833702,0.004552086372859776,-1.0,24.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,cal:calendar_1,calendar,0.0035657126,0.0029729534639045597,0.004202323406934738,1.0,27.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,cal:calendar_2,calendar,0.0027990027,0.002239921782165766,0.0032794046448543666,1.0,29.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,cal:calendar_3,calendar,0.0039805193,0.003235193097498268,0.0046960944891907275,1.0,25.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,validation,cal:calendar_4,calendar,0.0013197074,0.00104753976338543,0.0015877180354436859,1.0,30.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,log1p_count,own history,0.048108056,0.047400493267923595,0.04876981424167752,1.0,8.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,hot_flag,own history,0.03910942,0.03793730242177844,0.04007518077269197,-1.0,12.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,nb1_mean_log1p,neighbour history,0.04673932,0.04587318915873766,0.047656665183603765,1.0,9.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,nb2_mean_log1p,neighbour history,0.03172082,0.03107305085286498,0.032405361905694006,1.0,15.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,nb1_hot_frac,neighbour history,0.041716367,0.04062296049669385,0.04264297056943178,1.0,11.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,nb2_hot_frac,neighbour history,0.03699244,0.03622274985536933,0.03766287034377456,-1.0,14.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,eligible,own history,0.024656797,0.02379058487713337,0.02533703767694533,-1.0,16.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,share,own history,0.051494133,0.050607774686068294,0.052235701400786635,1.0,7.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,log1p_mean_4w,own history,0.038733944,0.038199954107403754,0.03923775618895888,1.0,13.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,log1p_mean_12w,own history,0.054800678,0.05411574048921466,0.055545276030898094,-1.0,6.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,log1p_mean_52w,own history,0.061445862,0.06052065948024392,0.06221335353329778,-1.0,4.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,hot_freq_52w,own history,0.04591708,0.0447937642224133,0.04685382777824998,1.0,10.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,type_log1p_mean_4w,own history,0.122765504,0.12003806382417678,0.12613557279109955,1.0,1.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,type_log1p_mean_12w,own history,0.11827441,0.11535881850868464,0.1215164640918374,1.0,2.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,type_log1p_mean_52w,own history,0.081861764,0.08060389049351216,0.0831514835357666,1.0,3.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,type_hot_freq_52w,own history,0.060295325,0.05818640906363726,0.06292986571788788,1.0,5.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,static:x_c_km,static,0.0036388943,0.003558394854189828,0.003721203608438373,1.0,27.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,static:y_c_km,static,0.0048193694,0.004663079185411334,0.004956836777273566,1.0,23.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,static:dist_center_km,static,0.006308183,0.006195879681035877,0.006417894689366222,-1.0,22.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,static:dist_loop_km,static,0.00717062,0.007026670570485294,0.007353951036930084,1.0,20.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,static:dist_ohare_km,static,0.0029648691,0.002908058883622289,0.003025109670124948,1.0,29.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,static:lr_mean_count,static,0.015992379,0.015478260768577456,0.016411051247268917,1.0,18.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,static:lr_hot_freq,static,0.019894158,0.0193542611785233,0.02036348474211991,1.0,17.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,static:nb1_lr_mean,static,0.0070221075,0.006903581030201167,0.007141131721436977,1.0,21.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,static:nb2_lr_mean,static,0.010689594,0.01047817834187299,0.010885852435603739,1.0,19.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,static:local_conc,static,0.004156971,0.004056464752648026,0.0042502393014729025,-1.0,25.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,cal:calendar_1,calendar,0.003966834,0.0032776886480860414,0.004696839186362922,-1.0,26.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,cal:calendar_2,calendar,0.0029876425,0.002390209841541946,0.0035466913133859633,1.0,28.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,cal:calendar_3,calendar,0.004358399,0.0035187759436666965,0.005216513352934271,-1.0,24.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,test,cal:calendar_4,calendar,0.0013981219,0.0010691069299355149,0.0017295864730840548,1.0,30.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,log1p_count,own history,0.04962324,0.0490573369897902,0.050160618498921394,1.0,8.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,hot_flag,own history,0.0412434,0.04044269351288676,0.041964513901621106,-1.0,12.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,nb1_mean_log1p,neighbour history,0.047829792,0.047109004110097885,0.04851733073592186,1.0,9.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,nb2_mean_log1p,neighbour history,0.03194957,0.03140886202454567,0.03244984224438667,1.0,15.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,nb1_hot_frac,neighbour history,0.04391743,0.043184933438897136,0.044647532235831025,1.0,11.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,nb2_hot_frac,neighbour history,0.03821441,0.03771218508481979,0.03869643798097968,-1.0,14.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,eligible,own history,0.026360743,0.025687425537034868,0.027000738866627214,-1.0,16.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,share,own history,0.05299646,0.05235162600874901,0.05362385548651218,1.0,7.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,log1p_mean_4w,own history,0.04002324,0.039574680756777524,0.04047537203878164,-1.0,13.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,log1p_mean_12w,own history,0.05551434,0.054983113147318366,0.0560778115876019,-1.0,5.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,log1p_mean_52w,own history,0.062439572,0.06186116132885218,0.0630428023636341,-1.0,4.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,hot_freq_52w,own history,0.047121495,0.046466263849288224,0.047791063971817496,1.0,10.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,type_log1p_mean_4w,own history,0.12000748,0.11830061189830303,0.12178237102925778,1.0,1.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,type_log1p_mean_12w,own history,0.1141993,0.1123530212789774,0.11613324601203204,1.0,2.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,type_log1p_mean_52w,own history,0.07768974,0.07644030079245567,0.07900950778275728,1.0,3.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,type_hot_freq_52w,own history,0.05537874,0.053832835797220466,0.057042397651821376,1.0,6.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,static:x_c_km,static,0.003689437,0.003635225788457319,0.003739266801858321,1.0,27.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,static:y_c_km,static,0.005109877,0.004979612131137401,0.005245558824390173,1.0,23.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,static:dist_center_km,static,0.00613237,0.0060520492726936935,0.00622115998994559,-1.0,22.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,static:dist_loop_km,static,0.0066277613,0.00645263419719413,0.006807335768826306,1.0,21.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,static:dist_ohare_km,static,0.0030639973,0.0030095222871750595,0.0031246281170751898,-1.0,28.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,static:lr_mean_count,static,0.016523918,0.016249798657372593,0.01678733816370368,1.0,18.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,static:lr_hot_freq,static,0.020411007,0.02010840573348105,0.020710118301212787,1.0,17.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,static:nb1_lr_mean,static,0.0069318856,0.006847673049196601,0.007018707820679993,1.0,20.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,static:nb2_lr_mean,static,0.010537893,0.010391808394342662,0.010681168199516833,1.0,19.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,static:local_conc,static,0.0043131798,0.004239292663987726,0.004390675132162869,-1.0,24.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,cal:calendar_1,calendar,0.0037513245,0.0032463915296830235,0.004213941632770002,-1.0,26.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,cal:calendar_2,calendar,0.002885296,0.0025033389509189876,0.00329024315578863,1.0,29.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,cal:calendar_3,calendar,0.0041555893,0.003548354411032051,0.004738502844702452,-1.0,25.0
+stresnet_type_burglary_500m,ST-ResNet+,500,BURGLARY,all,cal:calendar_4,calendar,0.0013575355,0.00114400346938055,0.0015848899667616932,1.0,30.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,log1p_count,own history,0.048036486,0.047830166295170784,0.04824213543906808,1.0,9.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,hot_flag,own history,0.04189651,0.04172437703236938,0.0420603558421135,-1.0,13.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,nb1_mean_log1p,neighbour history,0.052093416,0.0515279465354979,0.05267622852697969,1.0,8.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,nb2_mean_log1p,neighbour history,0.03571033,0.035343604348599914,0.03610936151817441,-1.0,14.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,nb1_hot_frac,neighbour history,0.04576244,0.045384764298796655,0.04611257892102003,1.0,11.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,nb2_hot_frac,neighbour history,0.03004695,0.02979180417023599,0.030267136776819824,1.0,17.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,eligible,own history,0.0324056,0.03190171932801604,0.03289206689223647,-1.0,16.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,share,own history,0.05509339,0.054711634013801816,0.05544568439945578,1.0,7.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,log1p_mean_4w,own history,0.04794307,0.04773024488240481,0.048159976862370966,1.0,10.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,log1p_mean_12w,own history,0.061152402,0.06067762700840831,0.061688448395580055,-1.0,6.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,log1p_mean_52w,own history,0.06493672,0.06448561735451222,0.06538497880101204,-1.0,5.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,hot_freq_52w,own history,0.043823093,0.04353112168610096,0.04410139415413141,1.0,12.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,type_log1p_mean_4w,own history,0.08614119,0.08544788453727961,0.08683359920978546,1.0,1.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,type_log1p_mean_12w,own history,0.07857723,0.07763647772371769,0.07956029940396547,1.0,2.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,type_log1p_mean_52w,own history,0.0692283,0.06879025641828776,0.06967968195676803,1.0,3.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,type_hot_freq_52w,own history,0.06806686,0.06756046880036592,0.06858397237956523,1.0,4.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,static:x_c_km,static,0.005109141,0.0050467837485484775,0.005172798084095121,-1.0,25.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,static:y_c_km,static,0.004477474,0.0044100996688939634,0.0045374489156529306,1.0,27.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,static:dist_center_km,static,0.008903805,0.008828887157142163,0.008979880227707326,-1.0,21.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,static:dist_loop_km,static,0.0075307377,0.007445760304108262,0.007615096552763134,1.0,22.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,static:dist_ohare_km,static,0.0050289915,0.004964732751250267,0.005096764175686985,1.0,26.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,static:lr_mean_count,static,0.022274407,0.022130628395825625,0.022428181115537883,1.0,18.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,static:lr_hot_freq,static,0.033249356,0.03304584389552474,0.03346026334911585,1.0,15.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,static:nb1_lr_mean,static,0.014328274,0.014223957201465964,0.01444663661532104,1.0,20.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,static:nb2_lr_mean,static,0.017677119,0.017495964700356127,0.017862068954855204,1.0,19.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,static:local_conc,static,0.0062399115,0.006194922665599734,0.006285221653524786,-1.0,24.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,cal:calendar_1,calendar,0.0017306969,0.0014021793380379678,0.0020742004679050294,1.0,30.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,cal:calendar_2,calendar,0.0064532068,0.005190717941150069,0.0074987770640291265,-1.0,23.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,cal:calendar_3,calendar,0.0020588508,0.0016444129752926529,0.0024589390959590673,-1.0,29.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,validation,cal:calendar_4,calendar,0.004024035,0.003247036301763728,0.004705938964616507,1.0,28.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,log1p_count,own history,0.048505466,0.04824353214353323,0.04873227747157216,1.0,10.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,hot_flag,own history,0.041962653,0.04177113063633442,0.042171618528664113,-1.0,13.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,nb1_mean_log1p,neighbour history,0.05282448,0.05203962596133351,0.05361837781965732,1.0,8.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,nb2_mean_log1p,neighbour history,0.037205443,0.0366702982224524,0.03775323927402496,-1.0,14.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,nb1_hot_frac,neighbour history,0.04711862,0.0468888177536428,0.047340650018304585,1.0,11.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,nb2_hot_frac,neighbour history,0.031212592,0.03108509802259505,0.031338223814964296,1.0,17.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,eligible,own history,0.03333899,0.03280578944832087,0.03386292112991214,-1.0,15.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,share,own history,0.056149244,0.05576363280415535,0.05649584485217929,1.0,7.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,log1p_mean_4w,own history,0.04888458,0.0486717464402318,0.04909315137192607,1.0,9.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,log1p_mean_12w,own history,0.061287064,0.06076387083157897,0.06189473373815417,-1.0,6.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,log1p_mean_52w,own history,0.06609246,0.06558200512081384,0.06656636856496334,-1.0,4.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,hot_freq_52w,own history,0.04453848,0.04426122745499015,0.0448084220290184,1.0,12.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,type_log1p_mean_4w,own history,0.08484783,0.0838831627741456,0.08583514839410782,1.0,1.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,type_log1p_mean_12w,own history,0.07612411,0.07483017165213823,0.07749564051628113,1.0,2.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,type_log1p_mean_52w,own history,0.06747612,0.06672022100538015,0.06822297386825085,1.0,3.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,type_hot_freq_52w,own history,0.06472045,0.06390678510069847,0.06555747911334038,1.0,5.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,static:x_c_km,static,0.00511916,0.005071901064366102,0.0051747402059845625,-1.0,25.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,static:y_c_km,static,0.00422377,0.004174339992459863,0.004272732860408723,1.0,27.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,static:dist_center_km,static,0.00865589,0.00857429935131222,0.008740928675979375,-1.0,21.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,static:dist_loop_km,static,0.007592889,0.007497822737786919,0.007685325248166919,1.0,22.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,static:dist_ohare_km,static,0.004981166,0.0049396563321352,0.0050225690705701705,1.0,26.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,static:lr_mean_count,static,0.021962287,0.021808756096288563,0.022105423314496876,1.0,18.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,static:lr_hot_freq,static,0.03276528,0.0325084749609232,0.03301424141973257,1.0,16.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,static:nb1_lr_mean,static,0.014317195,0.014170505851507188,0.014462538342922927,1.0,20.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,static:nb2_lr_mean,static,0.01798453,0.01775956400670111,0.018201530119404195,1.0,19.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,static:local_conc,static,0.0060444437,0.005998079793062061,0.006087945145554841,-1.0,24.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,cal:calendar_1,calendar,0.0017963266,0.0014257794042350723,0.002163776411907747,-1.0,30.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,cal:calendar_2,calendar,0.006341035,0.005113894492387772,0.007473407860379666,1.0,23.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,cal:calendar_3,calendar,0.0021390158,0.0016909078171011061,0.0025937204132787882,-1.0,29.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,test,cal:calendar_4,calendar,0.0037884477,0.0029688873270060866,0.004584922827780246,1.0,28.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,log1p_count,own history,0.048263878,0.048083444312214854,0.04843146912753582,1.0,10.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,hot_flag,own history,0.041926965,0.04179419195279479,0.04207862326875329,-1.0,13.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,nb1_mean_log1p,neighbour history,0.05244397,0.05193081460893154,0.05292802760377526,1.0,8.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,nb2_mean_log1p,neighbour history,0.036422852,0.03601483665406704,0.03682039529085159,-1.0,14.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,nb1_hot_frac,neighbour history,0.046407957,0.04609611239284277,0.04668946992605925,1.0,11.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,nb2_hot_frac,neighbour history,0.030602997,0.030389214958995582,0.030804450251162054,1.0,17.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,eligible,own history,0.032850552,0.03247153116390109,0.03323190407827496,-1.0,16.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,share,own history,0.05559781,0.05531304776668548,0.05590140111744404,1.0,7.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,log1p_mean_4w,own history,0.04839438,0.048190017323940994,0.048600568994879724,1.0,9.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,log1p_mean_12w,own history,0.06121568,0.06083448808640242,0.06160123776644468,-1.0,6.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,log1p_mean_52w,own history,0.06548697,0.06510009877383709,0.0658664982765913,-1.0,5.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,hot_freq_52w,own history,0.04416393,0.043935319129377606,0.0443944638594985,1.0,12.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,type_log1p_mean_4w,own history,0.08552677,0.08489666804671288,0.08614823538810015,1.0,1.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,type_log1p_mean_12w,own history,0.07740652,0.07648789994418621,0.07835597693920135,1.0,2.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,type_log1p_mean_52w,own history,0.06839618,0.0678854115307331,0.06889062132686377,1.0,3.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,type_hot_freq_52w,own history,0.06646459,0.06582337599247694,0.06711476035416127,1.0,4.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,static:x_c_km,static,0.005113871,0.0050735923112370076,0.0051586813759058716,-1.0,25.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,static:y_c_km,static,0.0043567284,0.004302144714165479,0.004414709436241537,1.0,27.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,static:dist_center_km,static,0.00878514,0.008720390382222831,0.008853113069199026,-1.0,21.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,static:dist_loop_km,static,0.007560093,0.00749018422793597,0.007622248178813606,1.0,22.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,static:dist_ohare_km,static,0.0050060893,0.004967281769495457,0.00505005925660953,1.0,26.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,static:lr_mean_count,static,0.022125585,0.022008944442495702,0.02223528199829161,1.0,18.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,static:lr_hot_freq,static,0.03301778,0.032841583341360094,0.033182752318680286,1.0,15.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,static:nb1_lr_mean,static,0.014322688,0.01423121951520443,0.014408251736313105,1.0,20.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,static:nb2_lr_mean,static,0.017823698,0.017683913512155414,0.01796158738434315,1.0,19.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,static:local_conc,static,0.0061463634,0.006107894878368825,0.0061890639830380675,-1.0,24.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,cal:calendar_1,calendar,0.0017621064,0.0015036433818750084,0.002012160298181698,-1.0,30.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,cal:calendar_2,calendar,0.0063995686,0.005530758143868298,0.007277700153645128,1.0,23.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,cal:calendar_3,calendar,0.0020968243,0.001765424440964125,0.0024080576142296193,-1.0,29.0
+stresnet_type_criminal_damage_500m,ST-ResNet+,500,CRIMINAL DAMAGE,all,cal:calendar_4,calendar,0.0039114407,0.0033244949067011476,0.004522226436529308,1.0,28.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,log1p_count,own history,0.045489755,0.04484072383493185,0.04612516863271594,1.0,9.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,hot_flag,own history,0.03684904,0.03648520587012172,0.03721349677070975,-1.0,13.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,nb1_mean_log1p,neighbour history,0.04300809,0.04226549342274666,0.04372731512412429,1.0,10.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,nb2_mean_log1p,neighbour history,0.032761306,0.032252727262675765,0.033246304094791415,1.0,15.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,nb1_hot_frac,neighbour history,0.035690513,0.03527428898960352,0.036106107756495476,1.0,14.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,nb2_hot_frac,neighbour history,0.03931789,0.03892659666016698,0.03969204556196928,-1.0,11.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,eligible,own history,0.049941182,0.04943911461159587,0.05045357905328274,-1.0,6.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,share,own history,0.052548468,0.05220772512257099,0.05292795673012733,-1.0,5.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,log1p_mean_4w,own history,0.0369016,0.036440151557326314,0.03732581613585353,1.0,12.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,log1p_mean_12w,own history,0.048066556,0.04762085536494851,0.04853507215157151,-1.0,8.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,log1p_mean_52w,own history,0.06316649,0.06274891309440137,0.06354206409305334,-1.0,3.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,hot_freq_52w,own history,0.04896367,0.0485181181691587,0.049425417091697454,-1.0,7.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,type_log1p_mean_4w,own history,0.16698031,0.1635621752589941,0.17052602171897888,1.0,1.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,type_log1p_mean_12w,own history,0.12504995,0.12297685090452433,0.1269478417932987,1.0,2.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,type_log1p_mean_52w,own history,0.059128705,0.058469812478870155,0.05986319109797478,1.0,4.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,type_hot_freq_52w,own history,0.03240041,0.03203610982745886,0.03276070123538375,-1.0,16.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,static:x_c_km,static,0.0039458233,0.003863231575815007,0.004020711092744022,1.0,23.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,static:y_c_km,static,0.0026277818,0.0025785851175896823,0.0026742713176645338,-1.0,25.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,static:dist_center_km,static,0.0070583452,0.007003875100053847,0.007105943257920444,-1.0,21.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,static:dist_loop_km,static,0.004498745,0.004441700910683721,0.004555781173985451,1.0,22.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,static:dist_ohare_km,static,0.002408926,0.002372422273037955,0.0024432250997051598,1.0,26.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,static:lr_mean_count,static,0.014735923,0.014627623185515404,0.014845966920256614,1.0,18.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,static:lr_hot_freq,static,0.019696698,0.01950437859632075,0.019872020557522775,1.0,17.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,static:nb1_lr_mean,static,0.007964126,0.007878856733441353,0.00804972134064883,1.0,20.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,static:nb2_lr_mean,static,0.012463513,0.012345322826877236,0.012577294744551182,1.0,19.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,static:local_conc,static,0.003242881,0.003194569505285472,0.003291908383835107,-1.0,24.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,cal:calendar_1,calendar,0.00081243133,0.000661376204516273,0.0009686615812825039,-1.0,30.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,cal:calendar_2,calendar,0.002234264,0.00179847794061061,0.002638703736010939,-1.0,27.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,cal:calendar_3,calendar,0.0010349536,0.000840475331642665,0.0012148636131314558,-1.0,28.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,validation,cal:calendar_4,calendar,0.0010117226,0.0007840747057343833,0.0012317055778112262,-1.0,29.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,log1p_count,own history,0.041877985,0.04139192178845406,0.0424387070350349,1.0,9.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,hot_flag,own history,0.034454737,0.03420136496424675,0.03471728386357427,-1.0,13.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,nb1_mean_log1p,neighbour history,0.039161127,0.038571983482688664,0.03980354089289904,1.0,10.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,nb2_mean_log1p,neighbour history,0.029723024,0.029358177818357943,0.030118473432958127,1.0,16.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,nb1_hot_frac,neighbour history,0.033094365,0.03286295887082815,0.033338613156229255,1.0,15.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,nb2_hot_frac,neighbour history,0.036992144,0.036732482723891735,0.03724528895691037,-1.0,12.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,eligible,own history,0.04717232,0.04652758445590734,0.04782825252041221,-1.0,6.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,share,own history,0.051439773,0.05090745119377971,0.05197554817423224,-1.0,5.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,log1p_mean_4w,own history,0.03400799,0.033672623243182896,0.03435997944325209,1.0,14.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,log1p_mean_12w,own history,0.044523373,0.044112983718514444,0.044922875706106424,-1.0,8.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,log1p_mean_52w,own history,0.058833767,0.05855664554983377,0.0591328427195549,-1.0,4.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,hot_freq_52w,own history,0.04652089,0.04606968630105257,0.046968710329383614,-1.0,7.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,type_log1p_mean_4w,own history,0.17808414,0.17525054812431334,0.18110945634543896,1.0,1.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,type_log1p_mean_12w,own history,0.13498724,0.13332892209291458,0.13671207204461097,1.0,2.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,type_log1p_mean_52w,own history,0.06876308,0.06760901622474194,0.06989869382232428,1.0,3.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,type_hot_freq_52w,own history,0.038527355,0.037702399771660566,0.039390941895544526,-1.0,11.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,static:x_c_km,static,0.0036521666,0.0036045887041836976,0.003692980983760208,1.0,23.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,static:y_c_km,static,0.0023717396,0.002321997017133981,0.002420128835365176,-1.0,26.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,static:dist_center_km,static,0.0071182153,0.0069838863564655185,0.007232767972163856,-1.0,21.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,static:dist_loop_km,static,0.004269003,0.004186832066625357,0.004344855353701859,1.0,22.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,static:dist_ohare_km,static,0.0024229675,0.0023789043363649396,0.002471944410353899,1.0,25.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,static:lr_mean_count,static,0.01469316,0.014618134521879256,0.014761647046543657,1.0,18.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,static:lr_hot_freq,static,0.019797156,0.019674420822411776,0.019911999395117164,1.0,17.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,static:nb1_lr_mean,static,0.007757133,0.007641994953155517,0.007868803082965314,1.0,20.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,static:nb2_lr_mean,static,0.012067637,0.011771753942593933,0.012344059743918478,1.0,19.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,static:local_conc,static,0.003075526,0.0030498880601953714,0.00310160624794662,-1.0,24.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,cal:calendar_1,calendar,0.00073544035,0.0005989667741232551,0.0008813612250378356,-1.0,30.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,cal:calendar_2,calendar,0.0020453937,0.0016288736747810616,0.002435097866691649,-1.0,27.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,cal:calendar_3,calendar,0.0009303847,0.0007572542817797512,0.0011018771037925035,-1.0,28.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,test,cal:calendar_4,calendar,0.0009008385,0.000686609442345798,0.0011144488584250213,-1.0,29.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,log1p_count,own history,0.04378122,0.04312961706891656,0.044430202525109055,1.0,9.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,hot_flag,own history,0.035718184,0.035344590432941914,0.03614882733672857,-1.0,12.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,nb1_mean_log1p,neighbour history,0.04119054,0.04050235906615853,0.04190523950383067,1.0,10.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,nb2_mean_log1p,neighbour history,0.031327467,0.030817037262022496,0.0318701115436852,1.0,16.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,nb1_hot_frac,neighbour history,0.034464415,0.03406663239002228,0.03492525462061167,1.0,15.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,nb2_hot_frac,neighbour history,0.038220543,0.03784536048769951,0.03863410297781229,-1.0,11.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,eligible,own history,0.048635706,0.048087766766548155,0.049197866674512626,-1.0,6.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,share,own history,0.052022785,0.051663781981915236,0.05236464273184538,-1.0,5.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,log1p_mean_4w,own history,0.035535872,0.035050454828888175,0.036023922730237246,1.0,13.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,log1p_mean_12w,own history,0.046392966,0.04584235595539212,0.04697890011593699,-1.0,8.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,log1p_mean_52w,own history,0.0611176,0.060503621399402616,0.06176779679954052,-1.0,4.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,hot_freq_52w,own history,0.047804955,0.047348223812878135,0.048291257862001655,-1.0,7.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,type_log1p_mean_4w,own history,0.17222667,0.16958837024867535,0.17489571459591388,1.0,1.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,type_log1p_mean_12w,own history,0.1297472,0.12771934494376183,0.13159315660595894,1.0,2.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,type_log1p_mean_52w,own history,0.063672125,0.06222057342529297,0.06512685734778642,1.0,3.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,type_hot_freq_52w,own history,0.035303846,0.03441721731796861,0.03623585812747478,-1.0,14.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,static:x_c_km,static,0.0038074225,0.0037447914946824312,0.0038763700635172428,1.0,23.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,static:y_c_km,static,0.002506927,0.0024585549428593366,0.0025554477178957313,-1.0,25.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,static:dist_center_km,static,0.007086313,0.007023587718140334,0.0071554313180968165,-1.0,21.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,static:dist_loop_km,static,0.004390381,0.004333168128505349,0.004450144490692765,1.0,22.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,static:dist_ohare_km,static,0.0024154417,0.0023850578349083663,0.002445710264146328,1.0,26.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,static:lr_mean_count,static,0.014715635,0.014643709803931416,0.014788799220696092,1.0,18.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,static:lr_hot_freq,static,0.019743735,0.01962604122236371,0.019866643566638233,1.0,17.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,static:nb1_lr_mean,static,0.007865786,0.007785610971041024,0.007950821775011718,1.0,20.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,static:nb2_lr_mean,static,0.01227628,0.012113541830331087,0.012446316285058856,1.0,19.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,static:local_conc,static,0.0031638816,0.0031257643888238816,0.0032038016943261027,-1.0,24.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,cal:calendar_1,calendar,0.00077630585,0.0006642865177127532,0.0008833322557620704,-1.0,30.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,cal:calendar_2,calendar,0.0021449735,0.0018362991308094934,0.002447402151301503,-1.0,27.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,cal:calendar_3,calendar,0.0009854046,0.0008508567465469241,0.0011231445125304163,-1.0,28.0
+stresnet_type_narcotics_500m,ST-ResNet+,500,NARCOTICS,all,cal:calendar_4,calendar,0.00095941656,0.000800660508684814,0.0011298577301204205,-1.0,29.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,log1p_count,own history,0.047435615,0.04717774745076895,0.04766436330974102,1.0,8.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,hot_flag,own history,0.03637081,0.0359737554565072,0.03673414122313261,-1.0,13.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,nb1_mean_log1p,neighbour history,0.04802187,0.04751741029322147,0.04851392516866326,1.0,7.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,nb2_mean_log1p,neighbour history,0.03826037,0.03770527690649032,0.038818540144711734,1.0,12.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,nb1_hot_frac,neighbour history,0.032709908,0.03237071447074413,0.03301109811291099,1.0,14.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,nb2_hot_frac,neighbour history,0.028082049,0.027851933147758245,0.028284721076488495,1.0,16.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,eligible,own history,0.051134292,0.050238755717873576,0.051947593688964844,-1.0,6.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,share,own history,0.041325536,0.04092000387609005,0.0416841072961688,1.0,11.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,log1p_mean_4w,own history,0.045498747,0.04524058476090431,0.04575656251981854,1.0,9.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,log1p_mean_12w,own history,0.051577542,0.05116160213947296,0.052022213116288185,-1.0,5.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,log1p_mean_52w,own history,0.0639579,0.06333406455814838,0.06453731711953878,-1.0,4.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,hot_freq_52w,own history,0.032043327,0.03171856375411153,0.03234788235276938,1.0,15.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,type_log1p_mean_4w,own history,0.15759332,0.15625483132898807,0.15904587581753732,1.0,1.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,type_log1p_mean_12w,own history,0.1265723,0.1252772681415081,0.12798761203885078,1.0,2.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,type_log1p_mean_52w,own history,0.06999517,0.06941171865910292,0.07058748882263899,1.0,3.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,type_hot_freq_52w,own history,0.044865265,0.044206149876117706,0.045605449751019475,1.0,10.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,static:x_c_km,static,0.0034303295,0.003402537078363821,0.0034581129322759805,-1.0,26.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,static:y_c_km,static,0.005723545,0.005675902089569718,0.005774738872423768,-1.0,23.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,static:dist_center_km,static,0.00576056,0.005715362727642059,0.005802738608326763,-1.0,22.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,static:dist_loop_km,static,0.0063248775,0.00626578398514539,0.006392476032488048,1.0,21.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,static:dist_ohare_km,static,0.0023347016,0.002301249501761049,0.002365086012287065,1.0,28.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,static:lr_mean_count,static,0.012513603,0.01234947694465518,0.012675063265487552,1.0,18.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,static:lr_hot_freq,static,0.01609832,0.015872256178408862,0.016325131664052604,1.0,17.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,static:nb1_lr_mean,static,0.0069275373,0.006848861090838909,0.007000291906297207,1.0,20.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,static:nb2_lr_mean,static,0.00948729,0.00942130726762116,0.009555455320514739,1.0,19.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,static:local_conc,static,0.0055695944,0.005502078006975353,0.005639529507607222,-1.0,24.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,cal:calendar_1,calendar,0.0016519935,0.001373112265719101,0.0019482732430333271,1.0,29.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,cal:calendar_2,calendar,0.004013769,0.003223188582342118,0.0046672630589455364,-1.0,25.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,cal:calendar_3,calendar,0.0014870503,0.001199189297039993,0.0017505784053355453,-1.0,30.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,validation,cal:calendar_4,calendar,0.0032328137,0.0026081917283590885,0.0037959024659357963,-1.0,27.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,log1p_count,own history,0.0464841,0.04620709912851453,0.046761547401547435,1.0,8.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,hot_flag,own history,0.036877688,0.03645739303901792,0.037273723259568216,-1.0,13.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,nb1_mean_log1p,neighbour history,0.045866694,0.0453099500387907,0.04643317125737667,1.0,9.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,nb2_mean_log1p,neighbour history,0.037057493,0.0364814349450171,0.0376647018827498,1.0,12.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,nb1_hot_frac,neighbour history,0.032477003,0.03224189197644591,0.03271431969478726,1.0,15.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,nb2_hot_frac,neighbour history,0.028374573,0.028162287082523108,0.028601213917136194,1.0,16.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,eligible,own history,0.048957407,0.048480011895298956,0.0494278259575367,-1.0,7.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,share,own history,0.042206455,0.041795016173273324,0.04257787484675646,1.0,11.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,log1p_mean_4w,own history,0.04428869,0.04403707273304462,0.0445410474203527,1.0,10.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,log1p_mean_12w,own history,0.0494539,0.04901025388389826,0.049924444407224655,-1.0,6.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,log1p_mean_52w,own history,0.06422598,0.0637614220380783,0.06465267166495323,-1.0,4.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,hot_freq_52w,own history,0.033802215,0.0334849932231009,0.03409631364047527,1.0,14.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,type_log1p_mean_4w,own history,0.15560552,0.15463644154369832,0.15656438581645488,1.0,1.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,type_log1p_mean_12w,own history,0.12530647,0.12421616278588772,0.12636285908520223,1.0,2.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,type_log1p_mean_52w,own history,0.07469312,0.07380389124155044,0.07550910525023938,1.0,3.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,type_hot_freq_52w,own history,0.04978213,0.0490423102863133,0.050400113314390184,1.0,5.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,static:x_c_km,static,0.0036066596,0.0035362068563699724,0.003667071874951944,-1.0,26.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,static:y_c_km,static,0.0055912775,0.005489480495452881,0.005680094205308706,-1.0,24.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,static:dist_center_km,static,0.005808314,0.0057511965394951405,0.005863929225597531,-1.0,23.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,static:dist_loop_km,static,0.0061397827,0.006106752855703235,0.00617424106458202,1.0,21.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,static:dist_ohare_km,static,0.0023959884,0.0023567187367007137,0.002434321597684175,1.0,28.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,static:lr_mean_count,static,0.0128059825,0.012663664924912155,0.012945759226568043,1.0,18.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,static:lr_hot_freq,static,0.016329598,0.01612692829221487,0.016525797499343752,1.0,17.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,static:nb1_lr_mean,static,0.0068424866,0.006777817849069834,0.006912259734235704,1.0,20.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,static:nb2_lr_mean,static,0.009435941,0.009345013415440917,0.009527727449312805,1.0,19.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,static:local_conc,static,0.00583242,0.005767012515570968,0.005888924282044172,-1.0,22.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,cal:calendar_1,calendar,0.0015473353,0.0012913812941405922,0.0018257184827234596,-1.0,30.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,cal:calendar_2,calendar,0.0036869536,0.0029659591906238346,0.0043496502796187995,1.0,25.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,cal:calendar_3,calendar,0.0015805853,0.0012737128912704066,0.0019029219954973086,-1.0,29.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,test,cal:calendar_4,calendar,0.0029372405,0.002308523398824036,0.0035321994742844253,1.0,27.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,log1p_count,own history,0.046982586,0.04675437901169062,0.04720393465831876,1.0,9.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,hot_flag,own history,0.03660996,0.03632322205230594,0.03690217407420278,-1.0,13.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,nb1_mean_log1p,neighbour history,0.046991646,0.04651943240314722,0.047468262165784834,1.0,8.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,nb2_mean_log1p,neighbour history,0.037685055,0.03724266653880477,0.03811746202409268,1.0,12.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,nb1_hot_frac,neighbour history,0.032597527,0.032397611904889344,0.032807772234082225,1.0,15.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,nb2_hot_frac,neighbour history,0.028222555,0.02805439094081521,0.02838126113638282,1.0,16.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,eligible,own history,0.050104603,0.049520026054233314,0.05072462046518922,-1.0,6.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,share,own history,0.041742504,0.041456873156130315,0.04204460196197033,1.0,11.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,log1p_mean_4w,own history,0.04491787,0.04467339962720871,0.045148528460413215,1.0,10.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,log1p_mean_12w,own history,0.050556332,0.05013556051999331,0.05098372921347618,-1.0,5.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,log1p_mean_52w,own history,0.064086996,0.06367016099393367,0.06446731146425008,-1.0,4.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,hot_freq_52w,own history,0.032884497,0.032555378042161465,0.033202117681503295,1.0,14.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,type_log1p_mean_4w,own history,0.1566706,0.15580945014953612,0.1576181933283806,1.0,1.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,type_log1p_mean_12w,own history,0.12598395,0.1251383639872074,0.1269536316394806,1.0,2.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,type_log1p_mean_52w,own history,0.07222458,0.07138543352484703,0.07306824773550033,1.0,3.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,type_hot_freq_52w,own history,0.047210783,0.046358185913413764,0.048025655839592216,1.0,7.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,static:x_c_km,static,0.0035142377,0.003473983920412138,0.0035578424285631627,-1.0,26.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,static:y_c_km,static,0.0056600682,0.005605694290716201,0.005714591848663986,-1.0,24.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,static:dist_center_km,static,0.0057818457,0.005748939141631127,0.005814266321249306,-1.0,22.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,static:dist_loop_km,static,0.006235186,0.006193152407649905,0.006280728185083717,1.0,21.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,static:dist_ohare_km,static,0.0023636767,0.002336441050283611,0.002392424538265914,1.0,28.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,static:lr_mean_count,static,0.012649626,0.01253604379016906,0.012766301329247654,1.0,18.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,static:lr_hot_freq,static,0.016205212,0.01605320447124541,0.016369116259738803,1.0,17.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,static:nb1_lr_mean,static,0.0068849684,0.006832114490680397,0.006936681340448558,1.0,20.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,static:nb2_lr_mean,static,0.009460433,0.009402956254780293,0.009511187323369086,1.0,19.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,static:local_conc,static,0.005693536,0.005634056823328138,0.005751612142194063,-1.0,23.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,cal:calendar_1,calendar,0.001600394,0.001385149039560929,0.0018021990690613165,-1.0,29.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,cal:calendar_2,calendar,0.003855709,0.0033243092591874303,0.004379098443314433,1.0,25.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,cal:calendar_3,calendar,0.0015329417,0.001311853973311372,0.0017538859305204822,-1.0,30.0
+stresnet_type_theft_500m,ST-ResNet+,500,THEFT,all,cal:calendar_4,calendar,0.0030901514,0.002624790201662108,0.0035500367172062396,1.0,27.0

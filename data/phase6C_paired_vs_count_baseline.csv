@@ -1,0 +1,46 @@
+model,key,split,metric,diff,ci_low,ci_high,p_value,note
+ST-ResNet+,stresnet,test,poisson_deviance,0.016460348700300775,0.00949701998132969,0.023430754580481345,0.0,diff > 0 means A is better (sign flipped: lower is better)
+ST-ResNet+,stresnet,test,MAE,0.001732100704923134,-0.011118720773352686,0.014342427882446065,0.464,diff > 0 means A is better (sign flipped: lower is better)
+ST-ResNet+,stresnet,test,RMSE,0.01780347834248075,0.006394352761857619,0.02834180318014308,0.0,diff > 0 means A is better (sign flipped: lower is better)
+ST-ResNet+,stresnet,test,WAPE,0.0008792147593580379,-0.005463594504847244,0.007501875882831181,0.464,diff > 0 means A is better (sign flipped: lower is better)
+ST-ResNet+,stresnet,test,spearman,0.00173334796059188,0.0013618181781871463,0.0021896087318012455,0.0,diff > 0 means A is better
+ST-ResNet+,stresnet,test_2025,poisson_deviance,0.020592135379579046,0.00969247517538122,0.03107401879064683,0.0,diff > 0 means A is better (sign flipped: lower is better)
+ST-ResNet+,stresnet,test_2025,MAE,0.0090155032390975,-0.009699526486651617,0.025152168188207275,0.252,diff > 0 means A is better (sign flipped: lower is better)
+ST-ResNet+,stresnet,test_2025,RMSE,0.024164228693876133,0.006109071699447938,0.04119929302072544,0.002,diff > 0 means A is better (sign flipped: lower is better)
+ST-ResNet+,stresnet,test_2025,WAPE,0.004575006836486262,-0.0048170698697444616,0.013197588911659654,0.252,diff > 0 means A is better (sign flipped: lower is better)
+ST-ResNet+,stresnet,test_2025,spearman,0.0016814224845578263,0.001167559331745685,0.002325203002901979,0.0,diff > 0 means A is better
+ST-ResNet+,stresnet,test_2026,poisson_deviance,0.011334166008345914,0.004574010795573286,0.01910865596016387,0.0,diff > 0 means A is better (sign flipped: lower is better)
+ST-ResNet+,stresnet,test_2026,MAE,-0.007304196400266916,-0.024418906526475326,0.009124584472385937,0.858,diff > 0 means A is better (sign flipped: lower is better)
+ST-ResNet+,stresnet,test_2026,RMSE,0.009874705170100473,-0.00037689996172430293,0.02160249908193621,0.03,diff > 0 means A is better (sign flipped: lower is better)
+ST-ResNet+,stresnet,test_2026,WAPE,-0.003708884185574912,-0.011958736976621576,0.0048064660894799735,0.858,diff > 0 means A is better (sign flipped: lower is better)
+ST-ResNet+,stresnet,test_2026,spearman,0.0017976366452059356,0.0011598738421474159,0.0024561004821377157,0.0,diff > 0 means A is better
+Graph WaveNet+,graph_wavenet,test,poisson_deviance,0.024987863059751536,0.018491312371075742,0.031842440557306326,0.0,diff > 0 means A is better (sign flipped: lower is better)
+Graph WaveNet+,graph_wavenet,test,MAE,0.012775372655925876,0.0007833983194278027,0.025103759526526066,0.021,diff > 0 means A is better (sign flipped: lower is better)
+Graph WaveNet+,graph_wavenet,test,RMSE,0.02055320089470425,0.009344588864855308,0.03151996412498132,0.0,diff > 0 means A is better (sign flipped: lower is better)
+Graph WaveNet+,graph_wavenet,test,WAPE,0.0064847824167869605,0.0003875809237429223,0.013172290287936213,0.021,diff > 0 means A is better (sign flipped: lower is better)
+Graph WaveNet+,graph_wavenet,test,spearman,0.0031060057122906937,0.0027017012523729094,0.0035986986594411905,0.0,diff > 0 means A is better
+Graph WaveNet+,graph_wavenet,test_2025,poisson_deviance,0.028999263232457606,0.018114766569834313,0.03955804359680487,0.0,diff > 0 means A is better (sign flipped: lower is better)
+Graph WaveNet+,graph_wavenet,test_2025,MAE,0.01984969166551842,0.00208878749050615,0.035894256578086134,0.015,diff > 0 means A is better (sign flipped: lower is better)
+Graph WaveNet+,graph_wavenet,test_2025,RMSE,0.026909495099243452,0.009136557256930494,0.04395454823613113,0.0,diff > 0 means A is better (sign flipped: lower is better)
+Graph WaveNet+,graph_wavenet,test_2025,WAPE,0.010072923569930503,0.0010253987858655528,0.01865656596262133,0.015,diff > 0 means A is better (sign flipped: lower is better)
+Graph WaveNet+,graph_wavenet,test_2025,spearman,0.0031742677625435922,0.0025918497136881965,0.003776767805871556,0.0,diff > 0 means A is better
+Graph WaveNet+,graph_wavenet,test_2026,poisson_deviance,0.020011040263221425,0.013951386615209732,0.02774505813347992,0.0,diff > 0 means A is better (sign flipped: lower is better)
+Graph WaveNet+,graph_wavenet,test_2026,MAE,0.003998479152151457,-0.010515208159016331,0.019780370690924105,0.418,diff > 0 means A is better (sign flipped: lower is better)
+Graph WaveNet+,graph_wavenet,test_2026,RMSE,0.012629958032662314,0.0022416478415732246,0.02664484712405067,0.005,diff > 0 means A is better (sign flipped: lower is better)
+Graph WaveNet+,graph_wavenet,test_2026,WAPE,0.002030325484296047,-0.005154793257169901,0.010450789805152478,0.418,diff > 0 means A is better (sign flipped: lower is better)
+Graph WaveNet+,graph_wavenet,test_2026,spearman,0.003021490792929793,0.0023296369594002554,0.0037889696275519107,0.0,diff > 0 means A is better
+ConvLSTM+,convlstm_plus,test,poisson_deviance,0.01863470090471253,0.012021055273252678,0.02536193728156479,0.0,diff > 0 means A is better (sign flipped: lower is better)
+ConvLSTM+,convlstm_plus,test,MAE,0.012579921693357088,0.0013176218659378403,0.024095110907570716,0.013,diff > 0 means A is better (sign flipped: lower is better)
+ConvLSTM+,convlstm_plus,test,RMSE,0.021606319040623267,0.011352716301295213,0.03111871962620688,0.0,diff > 0 means A is better (sign flipped: lower is better)
+ConvLSTM+,convlstm_plus,test,WAPE,0.006385571458363604,0.0006439877195780486,0.012611882899081134,0.013,diff > 0 means A is better (sign flipped: lower is better)
+ConvLSTM+,convlstm_plus,test,spearman,0.0018645373037526891,0.00153494838510439,0.002240943633049658,0.0,diff > 0 means A is better
+ConvLSTM+,convlstm_plus,test_2025,poisson_deviance,0.02236070157217962,0.011867146183432375,0.03232269717273005,0.0,diff > 0 means A is better (sign flipped: lower is better)
+ConvLSTM+,convlstm_plus,test_2025,MAE,0.019647693633754404,0.002958369563781571,0.03406274518430809,0.007,diff > 0 means A is better (sign flipped: lower is better)
+ConvLSTM+,convlstm_plus,test_2025,RMSE,0.028563090287086812,0.012750815311180042,0.04199442700704852,0.0,diff > 0 means A is better (sign flipped: lower is better)
+ConvLSTM+,convlstm_plus,test_2025,WAPE,0.009970417658528019,0.0014259563039088431,0.017750012876639742,0.007,diff > 0 means A is better (sign flipped: lower is better)
+ConvLSTM+,convlstm_plus,test_2025,spearman,0.001806747715960788,0.001367304384143525,0.002324336840673216,0.0,diff > 0 means A is better
+ConvLSTM+,convlstm_plus,test_2026,poisson_deviance,0.01401196463723453,0.007603936587082277,0.022322411267473596,0.0,diff > 0 means A is better (sign flipped: lower is better)
+ConvLSTM+,convlstm_plus,test_2026,MAE,0.003811150940198127,-0.009478456773495425,0.018516501972615177,0.384,diff > 0 means A is better (sign flipped: lower is better)
+ConvLSTM+,convlstm_plus,test_2026,RMSE,0.012938172790619262,0.0038854667950027457,0.02557923088696846,0.0,diff > 0 means A is better (sign flipped: lower is better)
+ConvLSTM+,convlstm_plus,test_2026,WAPE,0.001935205007688845,-0.004693117932942001,0.009803895667089434,0.384,diff > 0 means A is better (sign flipped: lower is better)
+ConvLSTM+,convlstm_plus,test_2026,spearman,0.00193608631720954,0.0013878319280042572,0.002544949057911383,0.0,diff > 0 means A is better

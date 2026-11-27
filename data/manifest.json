@@ -1,0 +1,182 @@
+{
+ "created": "2026-11-27T21:06:34",
+ "test_weeks": [
+  1253,
+  1346
+ ],
+ "test_dates": [
+  "2025-01-06",
+  "2026-10-19"
+ ],
+ "grids": [
+  500,
+  1000,
+  250
+ ],
+ "models": {
+  "500": [
+   "graph_wavenet",
+   "stgcn",
+   "stresnet",
+   "st_transformer",
+   "convlstm_plus"
+  ],
+  "1000": [
+   "graph_wavenet",
+   "stresnet",
+   "convlstm_plus"
+  ],
+  "250": [
+   "graph_wavenet",
+   "stresnet",
+   "convlstm_plus"
+  ]
+ },
+ "labels": {
+  "graph_wavenet": "Graph WaveNet+",
+  "stgcn": "STGCN+",
+  "stresnet": "ST-ResNet+",
+  "st_transformer": "ST-Transformer",
+  "convlstm_plus": "ConvLSTM+"
+ },
+ "types": [
+  "THEFT",
+  "BATTERY",
+  "CRIMINAL DAMAGE",
+  "NARCOTICS",
+  "ASSAULT",
+  "BURGLARY"
+ ],
+ "baselines": {
+  "500": "Historical frequency (52 weeks)",
+  "1000": "EWMA (half-life 4 weeks)",
+  "250": "Historical frequency (52 weeks)"
+ },
+ "files": {
+  "cells_1000m.parquet": 73655,
+  "cells_250m.parquet": 890825,
+  "cells_500m.parquet": 252549,
+  "model_results.csv": 4278,
+  "phase6C_count_metrics.csv": 6369,
+  "phase6C_paired_vs_count_baseline.csv": 7320,
+  "phase6D_dominant_type.csv": 285,
+  "phase6D_types_test.csv": 2355,
+  "phase6E_evaluation_variants.csv": 15491,
+  "phase6E_ex2020_2021.csv": 1403,
+  "phase7_feature_importance.csv": 173140,
+  "phase7_group_importance.csv": 16011,
+  "phase7_lag_dominance.csv": 4796,
+  "phase7_local_explanations.csv": 4469,
+  "phase7_shap_vs_permutation.csv": 3007,
+  "phase7_stability.csv": 11414,
+  "pred_1000m.parquet": 1790990,
+  "pred_250m.parquet": 13563475,
+  "pred_500m.parquet": 7229512,
+  "shap_500m.parquet": 6246596,
+  "types_500m.parquet": 7168843,
+  "types_K_500m.parquet": 5628,
+  "weeks_1000m.parquet": 5673,
+  "weeks_250m.parquet": 6277,
+  "weeks_500m.parquet": 5715
+ },
+ "check": [
+  {
+   "grid": 500,
+   "model": "Graph WaveNet+",
+   "lift_from_predictions": 6.5881570906270035,
+   "official_lift": 6.5881570906270035,
+   "match": true
+  },
+  {
+   "grid": 500,
+   "model": "STGCN+",
+   "lift_from_predictions": 6.585195328619454,
+   "official_lift": 6.585195328619454,
+   "match": true
+  },
+  {
+   "grid": 500,
+   "model": "ST-ResNet+",
+   "lift_from_predictions": 6.5779681387991635,
+   "official_lift": 6.5779681387991635,
+   "match": true
+  },
+  {
+   "grid": 500,
+   "model": "ST-Transformer",
+   "lift_from_predictions": 6.57395362487835,
+   "official_lift": 6.57395362487835,
+   "match": true
+  },
+  {
+   "grid": 500,
+   "model": "ConvLSTM+",
+   "lift_from_predictions": 6.57078303405392,
+   "official_lift": 6.57078303405392,
+   "match": true
+  },
+  {
+   "grid": 500,
+   "model": "baseline: Historical frequency (52 weeks)",
+   "lift_from_predictions": 6.538148201539377,
+   "official_lift": NaN,
+   "match": true
+  },
+  {
+   "grid": 1000,
+   "model": "Graph WaveNet+",
+   "lift_from_predictions": 7.900572899973026,
+   "official_lift": 7.900572899973026,
+   "match": true
+  },
+  {
+   "grid": 1000,
+   "model": "ST-ResNet+",
+   "lift_from_predictions": 7.875481281210154,
+   "official_lift": 7.875481281210154,
+   "match": true
+  },
+  {
+   "grid": 1000,
+   "model": "ConvLSTM+",
+   "lift_from_predictions": 7.891390690721447,
+   "official_lift": 7.891390690721447,
+   "match": true
+  },
+  {
+   "grid": 1000,
+   "model": "baseline: EWMA (half-life 4 weeks)",
+   "lift_from_predictions": 7.862344548211486,
+   "official_lift": NaN,
+   "match": true
+  },
+  {
+   "grid": 250,
+   "model": "Graph WaveNet+",
+   "lift_from_predictions": 8.875749794415503,
+   "official_lift": 8.875749794415503,
+   "match": true
+  },
+  {
+   "grid": 250,
+   "model": "ST-ResNet+",
+   "lift_from_predictions": 8.883937362731503,
+   "official_lift": 8.883937362731503,
+   "match": true
+  },
+  {
+   "grid": 250,
+   "model": "ConvLSTM+",
+   "lift_from_predictions": 8.872748074078594,
+   "official_lift": 8.872748074078594,
+   "match": true
+  },
+  {
+   "grid": 250,
+   "model": "baseline: Historical frequency (52 weeks)",
+   "lift_from_predictions": 8.7823246237945,
+   "official_lift": NaN,
+   "match": true
+  }
+ ]
+}
